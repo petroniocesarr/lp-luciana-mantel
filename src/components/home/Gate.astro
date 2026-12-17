@@ -4,16 +4,13 @@ const b = import.meta.env.BASE_URL;
 ---
 
 <div class="gate" data-gate role="dialog" aria-modal="true" aria-labelledby="gate-t">
-  <div class="gate__brand">
-    <span>Boutique de Casas</span>
-    <span class="logo-linha">
-      <span class="sr-only">Luciana Mantel</span>
-      <Fragment set:html={logo} />
-    </span>
-    <h2 class="gate__pergunta" id="gate-t">
-      O que te traz aqui?
-    </h2>
-  </div>
+  <header class="gate__topo">
+    <h2 class="gate__pergunta" id="gate-t">O que te traz aqui?</h2>
+    <p class="gate__marca">
+      <span class="gate__boutique">Boutique de Casas</span>
+      <span class="logo-linha"><span class="sr-only">Luciana Mantel</span><Fragment set:html={logo} /></span>
+    </p>
+  </header>
   <button type="button" class="gate__side" data-perfil="tem">
     <img src={`${b}media/img/lm14.webp`} alt="" width="1376" height="768" />
     <span class="gate__title">Tenho um imóvel</span>

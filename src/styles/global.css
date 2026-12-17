@@ -2887,27 +2887,6 @@ html.gate-open .gate {
 html.gate-open {
   overflow: hidden;
 }
-.gate__brand {
-  z-index: 2;
-  text-align: center;
-  font-family: var(--serif);
-  pointer-events: none;
-  text-shadow: 0 2px 18px #000c;
-  font-size: clamp(1.1rem, 1.8vw, 1.6rem);
-  font-weight: 300;
-  line-height: 1.1;
-  position: absolute;
-  top: clamp(1.5rem, 4vh, 3rem);
-  left: 0;
-  right: 0;
-}
-.gate__brand > span {
-  display: block;
-}
-.gate__brand .logo-linha {
-  width: min(26rem, 78vw);
-  margin: 0.7rem auto 0;
-}
 .gate__side {
   padding: clamp(2rem, 6vh, 5rem) var(--pad);
   text-align: center;
@@ -3272,15 +3251,6 @@ html.js [data-faq]:not(.is-pronto) .faq__painel {
 }
 
 /* ---------- Copy revisada (17/12) ---------- */
-.gate__brand {
-  pointer-events: none;
-}
-.gate__pergunta {
-  margin-top: clamp(1rem, 2.5vh, 1.75rem);
-  font-size: clamp(1.5rem, 2.6vw, 2.5rem);
-  font-weight: 400;
-  line-height: 1.1;
-}
 .gate__title,
 .gate__desc {
   text-shadow: 0 2px 20px #000000a6;
@@ -3422,9 +3392,6 @@ html[data-perfil='tem'] [data-caminho='tem'] {
     grid-template-columns: 3.25rem 1fr;
     gap: 0.75rem;
   }
-  .gate__side:first-of-type {
-    padding-top: 8.5rem;
-  }
 }
 
 .gate__side .gate__title {
@@ -3474,5 +3441,67 @@ html[data-perfil='tem'] [data-caminho='tem'] {
 @media (width<=75rem) {
   .header .sound__label {
     display: none;
+  }
+}
+
+/* Topo da tela de escolha: pergunta à esquerda, assinatura e logo à direita */
+.gate__topo {
+  z-index: 2;
+  pointer-events: none;
+  text-shadow: 0 1px 16px #000000a6;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: clamp(1.5rem, 4vh, 2.75rem) var(--pad) 0;
+  display: flex;
+  position: absolute;
+  inset: 0 0 auto;
+}
+.gate__pergunta {
+  font-family: var(--serif);
+  font-size: clamp(1.6rem, 2.6vw, 2.75rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+.gate__marca {
+  align-items: center;
+  gap: clamp(1rem, 1.6vw, 1.75rem);
+  display: flex;
+}
+.gate__boutique {
+  font-family: var(--sans);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  font-size: clamp(0.66rem, 0.85vw, 0.85rem);
+  font-weight: 500;
+  line-height: 1;
+}
+.gate__marca .logo-linha {
+  width: clamp(11rem, 19vw, 20rem);
+}
+.gate__desc {
+  text-wrap: balance;
+}
+@media (width<=48rem) {
+  .gate__topo {
+    gap: 1rem;
+  }
+  .gate__pergunta {
+    text-wrap: balance;
+    max-width: 9rem;
+    font-size: 1.45rem;
+  }
+  .gate__marca {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.6rem;
+  }
+  .gate__boutique {
+    letter-spacing: 0.14em;
+    font-size: 0.6rem;
+  }
+  .gate__marca .logo-linha {
+    width: 10rem;
   }
 }
