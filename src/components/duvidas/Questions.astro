@@ -1,0 +1,99 @@
+---
+import faq from '../../data/faq.json';
+
+const b = import.meta.env.BASE_URL;
+const total = faq.reduce((n, p) => n + p.categorias.reduce((m, c) => m + c.perguntas.length, 0), 0);
+const resposta = (r: string) => r.replaceAll('{base}', b);
+const busca = (q: string, r: string) =>
+  `${q} ${r.replace(/<[^>]+>/g, ' ')}`
+    .replaceAll('&amp;', '&')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/\s+/g, ' ')
+    .trim();
+---
+
+<div class="questions wrap" data-faq>
+  <div class="faq__search" role="search">
+    <label class="sr-only" for="faq-busca">
+      Buscar nas perguntas e respostas
+    </label>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5"></circle>
+      <path d="m15.5 15.5 5 5"></path>
+    </svg>
+    <input
+      id="faq-busca"
+      type="search"
+      placeholder="Buscar por palavra-chave"
+      autocomplete="off"
+      enterkeyhint="search"
+      data-faq-busca
+    />
+    <p class="faq__count" aria-live="polite" data-faq-total={total} data-faq-contagem>
+      {total} perguntas
+    </p>
+  </div>
+
+  <div class="faq__perfis" role="group" aria-label="Escolha o seu caso">
+    {faq.map((p) => (
+      <button type="button" class="faq__perfil" data-faq-perfil={p.id} aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          {p.id === 'imovel' ? (
+            <path d="M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5.5h4V20" />
+          ) : (
+            <path d="M4 10h16v10H4zM4 10l-.8-3.2L18.6 3l.8 3.2zM8 8.9 6.4 6M12.6 7.8 11 4.9M17.1 6.7 15.5 3.8" />
+          )}
+        </svg>
+        <strong>{p.titulo}</strong>
+        <span>{p.descricao}</span>
+      </button>
+    ))}
+  </div>
+
+  {faq.map((p) => (
+    <section class="faq__painel" id={p.ancora} aria-label={p.titulo} data-faq-painel={p.id}>
+      <div class="faq__cats" role="group" aria-label="Escolha a categoria">
+        {p.categorias.map((c) => (
+          <button type="button" class="faq__cat" data-faq-cat={c.id} aria-pressed="false">
+            {c.titulo} <small>{c.perguntas.length}</small>
+          </button>
+        ))}
+      </div>
+      <div class="faq__lista-grupos">
+        <p class="faq__painel-titulo">{p.titulo}</p>
+        {p.categorias.map((c) => (
+          <div class="faq__grupo" id={c.id} data-faq-grupo>
+            <h2 class="faq__grupo-titulo">{c.titulo}</h2>
+            {c.perguntas.map((x, i) => (
+              <details class="faq__item" data-faq-item data-busca={busca(x.q, x.r)}>
+                <summary>
+                  <span>{String(i + 1).padStart(2, '0')}</span>
+                  <strong>{x.q}</strong>
+                  <i aria-hidden="true" />
+                </summary>
+                <div class="faq__resposta" set:html={resposta(x.r)} />
+              </details>
+            ))}
+          </div>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <p class="faq__vazio" hidden data-faq-vazio>
+    Nenhuma pergunta encontrada. Tente outra palavra ou fale com a equipe pelo
+    <a href="https://wa.me/5511994172307" target="_blank" rel="noopener">
+      WhatsApp
+    </a>
+    .
+  </p>
+  <section class="questions__cta">
+    <h2 class="h2">Não encontrou a sua pergunta?</h2>
+    <p class="lead">Pergunte direto para a Luciana Mantel.</p>
+    <a class="btn btn--destaque" href={`${b}contato/#briefing`}>
+      Enviar uma pergunta <i class="btn__arrow"></i>
+    </a>
+  </section>
+</div>

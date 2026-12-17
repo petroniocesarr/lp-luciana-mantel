@@ -1,0 +1,41 @@
+---
+const b = import.meta.env.BASE_URL;
+---
+
+<section class="cta" id="apresentar" aria-labelledby="cta-casa-t" data-so="tem">
+  <div class="cta__bg">
+    <img
+      data-parallax
+      src={`${b}media/img/lm35.webp`}
+      alt="Ateliê com estante de livros do chão ao teto e banco escultórico de madeira"
+      loading="lazy"
+    />
+  </div>
+  <div class="cta__inner">
+    <p class="eyebrow" data-fade>
+      <span data-num></span> Apresentar minha casa
+    </p>
+    <h2 class="display cta__title" id="cta-casa-t" data-split>
+      Apresente sua casa.
+      <br />
+      <em>A cena a gente traz.</em>
+    </h2>
+    <p class="lead" data-fade>
+      Não há custo para cadastrar. Envie fotos do imóvel para avaliação da nossa curadoria.
+    </p>
+    <div class="cta__actions" data-fade>
+      <a class="btn" href={`${b}duvidas/#tenho-um-imovel`} data-magnetic>
+        Ver as dúvidas <i class="btn__arrow"></i>
+      </a>
+      <a
+        class="btn btn--destaque"
+        href="https://wa.me/5511976115218?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Luciana%20Mantel%20e%20quero%20apresentar%20minha%20casa."
+        target="_blank"
+        rel="noopener"
+        data-magnetic
+      >
+        Quero apresentar minha casa <i class="btn__arrow"></i>
+      </a>
+    </div>
+  </div>
+</section>

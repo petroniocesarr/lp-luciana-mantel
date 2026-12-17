@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import QuestionsHero from '../components/duvidas/QuestionsHero.astro';
+import Questions from '../components/duvidas/Questions.astro';
+import faq from '../data/faq.json';
+
+// Dados estruturados para o Google, gerados das mesmas perguntas da página
+const texto = (r: string) =>
+  r
+    .replace(/([^.!?:;\s])\s*<\/(li|p)>/g, '$1. ')
+    .replace(/<[^>]+>/g, ' ')
+    .replaceAll('&amp;', '&')
+    .replace(/\s+/g, ' ')
+    .replace(/ ([.,;:!?)])/g, '$1')
+    .trim();
+const seo = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq
+    .flatMap((p) => p.categorias.flatMap((c) => c.perguntas))
+    .map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: texto(x.r) } })),
+};
+---
+
+<Base
+  title="Central de dúvidas | Luciana Mantel"
+  description="Como funciona a locação de casas para filmagens, publicidade e eventos: respostas para proprietários de imóveis e para produtoras, agências e marcas."
+  path="duvidas/"
+  jsonLd={seo}
+>
+  <QuestionsHero />
+  <Questions />
+</Base>
+
+<script>
+  import '../scripts/duvidas.js';
+</script>

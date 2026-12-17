@@ -1,0 +1,7 @@
+node_modules/
+.astro/
+dist/
+dist-*/
+.netlify/
+.env*
+LEIA-ME.md

@@ -1,0 +1,53 @@
+---
+const b = import.meta.env.BASE_URL;
+---
+
+<section class="section about" aria-labelledby="about-t">
+  <div class="wrap about__grid">
+    <div class="about__photo" data-img-reveal>
+      <img
+        src={`${b}media/img/luciana-retrato-rosa.webp`}
+        alt="Luciana Mantel sorrindo, de camisa rosa, sentada em uma poltrona de madeira"
+        loading="lazy"
+        width="1400"
+        height="1540"
+      />
+      <p class="plaque about__badge">
+        <b>Luciana Mantel</b>
+        <i>/</i>
+        <span>Curadora de locações</span>
+      </p>
+    </div>
+    <div class="about__text">
+      <p class="eyebrow" data-fade>
+        <span data-num></span> Quem é Luciana Mantel
+      </p>
+      <h2 class="h2" id="about-t" data-split>
+        Quem está à frente da <em>Boutique de Casas Luciana Mantel</em>
+      </h2>
+      <p data-fade>
+        A Boutique de Casas Luciana Mantel é especializada na locação de casas de alto padrão para filmagens,
+        publicidade, editoriais e eventos de marca, com mais de 1.000 imóveis em São Paulo, no Rio de Janeiro e em todo
+        o Brasil.
+      </p>
+      <p data-fade>
+        Formada em Decoração pela Academia Brasileira de Artes, Luciana Mantel se tornou peça-chave na busca por casas
+        de alto padrão para filmagens e eventos. Há mais de dez anos conecta produtoras, agências e marcas às casas
+        ideais para cada história.
+      </p>
+      <p data-fade>
+        Ela ouve o que cada projeto pede, na estética e na técnica, e chega às casas certas porque conhece cada uma por
+        dentro: a luz de cada hora, os acessos, o que o proprietário permite. É esse olhar que faz cada indicação ser
+        certeira.
+      </p>
+      <p class="about__sign" data-fade>
+        Casas com identidade. Curadoria com assinatura.
+      </p>
+      <div data-fade>
+        <a class="btn" href={`${b}sobre/`} data-magnetic>
+          Conhecer a história <i class="btn__arrow"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

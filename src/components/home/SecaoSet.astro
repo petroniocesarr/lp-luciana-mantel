@@ -1,0 +1,89 @@
+---
+const b = import.meta.env.BASE_URL;
+---
+
+<section class="section set" aria-labelledby="set-t">
+  <div class="set__head">
+    <p class="eyebrow" data-fade>
+      <span data-num></span> Set real
+    </p>
+    <h2 class="h2" id="set-t" data-split>
+      Do roteiro ao <em>"gravando"</em>.
+    </h2>
+    <p class="lead" data-fade>
+      Casas preparadas para receber equipe, equipamento e elenco em dias de gravação. De campanhas, filmes e editoriais
+      a lançamentos e eventos de marca, cada casa da Luciana Mantel é escolhida para o que a sua produção pedir.
+    </p>
+  </div>
+  <div class="set__stage">
+    <div class="marquee marquee--giant set__marquee" data-marquee aria-hidden="true">
+      <div class="marquee__track">
+        <span>Ação</span>
+        <span>Luz</span>
+        <span>Câmera</span>
+        <span>Ação</span>
+        <span>Luz</span>
+        <span>Câmera</span>
+        <span>Ação</span>
+        <span>Luz</span>
+        <span>Câmera</span>
+        <span>Ação</span>
+        <span>Luz</span>
+        <span>Câmera</span>
+      </div>
+    </div>
+    <div class="set__grid">
+      <figure class="clip">
+        <div class="clip__media" data-img-reveal>
+          <img
+            src={`${b}media/img/set-foto1.webp`}
+            alt="Equipe filmando atriz em sala clássica com lareira, lustre e piso de madeira"
+            width="756"
+            height="1344"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <figcaption class="plaque">
+          <b>Take 01</b>
+          <i>/</i>
+          <span>Cena no salão</span>
+        </figcaption>
+      </figure>
+      <figure class="clip">
+        <div class="clip__media" data-img-reveal>
+          <img
+            src={`${b}media/img/set-foto2.webp`}
+            alt="Modelo caminhando ao lado da piscina de um casarão colonial durante gravação"
+            width="756"
+            height="1344"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <figcaption class="plaque">
+          <b>Take 02</b>
+          <i>/</i>
+          <span>Campanha de moda</span>
+        </figcaption>
+      </figure>
+      <figure class="clip">
+        <div class="clip__media" data-img-reveal>
+          <img
+            src={`${b}media/img/set-foto3.webp`}
+            alt="Equipe filmando atriz à beira da piscina de uma casa contemporânea"
+            width="756"
+            height="1344"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <figcaption class="plaque">
+          <b>Take 03</b>
+          <i>/</i>
+          <span>Cena à beira da piscina</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>

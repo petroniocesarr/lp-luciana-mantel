@@ -1,0 +1,687 @@
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { SplitText } from 'gsap/SplitText';
+import Lenis from 'lenis';
+import { createHero } from './hero.js';
+
+gsap.registerPlugin(ScrollTrigger, SplitText);
+var root = document.documentElement,
+  reduceMotion = matchMedia(`(prefers-reduced-motion: reduce)`).matches,
+  finePointer = matchMedia(`(hover: hover) and (pointer: fine)`).matches,
+  $ = (e, t = document) => t.querySelector(e),
+  $$ = (e, t = document) => [...t.querySelectorAll(e)],
+  EASE = `expo.out`,
+  state = { booted: !1, sound: !1, wantSound: !1 },
+  lenis,
+  pageCtx,
+  media,
+  hero,
+  cleanups = [];
+function initLenis() {
+  reduceMotion ||
+    ((lenis = new Lenis({ lerp: 0.09, wheelMultiplier: 1 })),
+    lenis.on(`scroll`, ScrollTrigger.update),
+    gsap.ticker.add((e) => lenis.raf(e * 1e3)),
+    gsap.ticker.lagSmoothing(0));
+}
+var ambient = () => document.getElementById(`ambient`),
+  MUSIC_VOLUME = 0.35,
+  PERFIL_KEY = `lm-perfil`,
+  getPerfil = () => {
+    try {
+      return sessionStorage.getItem(PERFIL_KEY);
+    } catch {
+      return null;
+    }
+  },
+  isGateOpen = () => root.classList.contains(`gate-open`);
+function syncRoot() {
+  root.classList.add(`js`);
+  let e = getPerfil();
+  (e && root.setAttribute(`data-perfil`, e),
+    root.classList.toggle(`is-booted`, state.booted),
+    root.classList.toggle(`sound-on`, state.sound));
+}
+function playSound() {
+  let e = ambient();
+  e &&
+    ((state.wantSound = !0),
+    gsap.killTweensOf(e),
+    (e.volume = 0),
+    e
+      .play()
+      .then(() => {
+        ((state.sound = !0), syncRoot(), gsap.to(e, { volume: MUSIC_VOLUME, duration: 2.5, ease: `power1.inOut` }));
+      })
+      .catch(armSoundOnGesture));
+}
+function stopSound() {
+  let e = ambient();
+  e &&
+    ((state.wantSound = !1),
+    (state.sound = !1),
+    syncRoot(),
+    gsap.killTweensOf(e),
+    gsap.to(e, { volume: 0, duration: 1, ease: `power1.out`, onComplete: () => e.pause() }));
+}
+function setSound(e) {
+  try {
+    localStorage.setItem(`lm-sound`, e ? `on` : `off`);
+  } catch {}
+  e ? playSound() : stopSound();
+}
+function armSoundOnGesture() {
+  let e = () => {
+    (window.removeEventListener(`pointerdown`, e),
+      window.removeEventListener(`keydown`, e),
+      state.wantSound && playSound());
+  };
+  (window.addEventListener(`pointerdown`, e, { once: !0 }), window.addEventListener(`keydown`, e, { once: !0 }));
+}
+(document.addEventListener(`click`, (e) => {
+  (e.target.closest(`[data-sound-toggle]`) && setSound(!state.sound),
+    e.target.closest(`[data-menu-toggle]`) && toggleMenu(),
+    e.target.closest(`[data-menu] a`) && toggleMenu(!1));
+}),
+  document.addEventListener(`visibilitychange`, () => {
+    let e = ambient();
+    e && state.wantSound && (document.hidden ? e.pause() : e.play().catch(() => {}));
+  }));
+function toggleMenu(e) {
+  let t = $(`[data-menu]`);
+  if (!t) return;
+  let n = e ?? !root.classList.contains(`menu-open`);
+  (root.classList.toggle(`menu-open`, n),
+    $(`[data-menu-toggle]`)?.setAttribute(`aria-expanded`, String(n)),
+    gsap.killTweensOf(t),
+    n
+      ? (lenis?.stop(),
+        gsap.set(t, { visibility: `visible` }),
+        gsap.to(t, { clipPath: `inset(0 0 0% 0)`, duration: 0.9, ease: `expo.inOut` }),
+        gsap.fromTo(
+          $$(`.menu__link span, .menu__foot > *`, t),
+          { yPercent: 110, opacity: 0 },
+          { yPercent: 0, opacity: 1, duration: 0.9, ease: EASE, stagger: 0.07, delay: 0.3 },
+        ))
+      : (lenis?.start(),
+        gsap.to(t, {
+          clipPath: `inset(0 0 100% 0)`,
+          duration: 0.7,
+          ease: `expo.inOut`,
+          onComplete: () => gsap.set(t, { visibility: `hidden` }),
+        })));
+}
+function runPreloader(e) {
+  let t = $(`#preloader`),
+    n = !1,
+    r = null;
+  try {
+    ((n = !!sessionStorage.getItem(`lm-seen`)), (r = localStorage.getItem(`lm-sound`)));
+  } catch {}
+  if ((r !== `off` && !reduceMotion && ((state.wantSound = !0), armSoundOnGesture()), !t || n || reduceMotion)) {
+    ((state.booted = !0), syncRoot(), e({ instant: !0 }));
+    return;
+  }
+  lenis?.stop();
+  try {
+    sessionStorage.setItem(`lm-seen`, `1`);
+  } catch {}
+  let i = $(`.preloader__logo`, t);
+  $(`[data-hero-stage]`);
+  let a = $$(`path, rect, polygon, polyline, line`, i).map((e) => ({ p: e, b: e.getBBox() })),
+    o = a.reduce((e, t) => Math.max(e, t.b.y + t.b.height), 0) / 2,
+    s = a.sort((e, t) => +(e.b.y + e.b.height / 2 > o) - (t.b.y + t.b.height / 2 > o) || e.b.x - t.b.x).map((e) => e.p);
+  s.forEach((e) => {
+    let t = e.getTotalLength();
+    gsap.set(e, { strokeDasharray: t, strokeDashoffset: t, opacity: 0 });
+  });
+  let c = Promise.race([hero?.ready ?? Promise.resolve(), new Promise((e) => setTimeout(e, 7e3))]),
+    l = gsap.to(i, { opacity: 0.5, duration: 0.9, ease: `sine.inOut`, yoyo: !0, repeat: -1, paused: !0 }),
+    u = 0.17,
+    d = gsap.timeline();
+  d.fromTo(i, { scale: 0.96 }, { scale: 1, duration: s.length * u + 1.6, ease: `power1.out` }, 0)
+    .set(s, { opacity: 1, stagger: u }, 0.15)
+    .to(s, { strokeDashoffset: 0, duration: 0.75, ease: `power2.inOut`, stagger: u }, 0.15)
+    .add(() => {
+      (d.pause(),
+        l.play(),
+        c.then(() => {
+          (l.kill(), d.resume());
+        }));
+    }, `+=0.25`)
+    .to(i, { autoAlpha: 0, duration: 0.7, ease: `power2.in` })
+    .add(() => e({ instant: !1 }))
+    .to(t, { autoAlpha: 0, duration: 0.9, ease: `power2.out` }, `<`)
+    .add(() => {
+      ((state.booted = !0), syncRoot(), isGateOpen() || lenis?.start(), warmRest());
+    });
+}
+function warmRest() {
+  let e = $$(`img[loading="lazy"]`),
+    t = 0,
+    n = () => {
+      (e.slice(t, t + 4).forEach((e) => {
+        e.loading = `eager`;
+      }),
+        (t += 4),
+        t < e.length && setTimeout(n, 350));
+    };
+  setTimeout(n, 600);
+}
+function splitLines(e) {
+  return SplitText.create(e, { type: `lines`, mask: `lines`, linesClass: `line` });
+}
+function playIntro({ instant: e }) {
+  let t = $(`[data-header]`),
+    n = e ? 0.15 : 0.5;
+  ($(`[data-hero]`) ||
+    gsap.fromTo(
+      t,
+      { yPercent: -100, opacity: 0 },
+      { yPercent: 0, opacity: 1, duration: 1.2, ease: EASE, delay: n, clearProps: `transform,opacity` },
+    ),
+    $(`[data-hero]`) &&
+      (hero?.fadeIn(e ? 1.2 : 2),
+      gsap
+        .timeline({ delay: n })
+        .fromTo(
+          $$(`.hero__actions .btn`),
+          { y: 50, opacity: 0 },
+          { y: 0, opacity: 1, duration: 1.3, ease: EASE, stagger: 0.12 },
+          0.2,
+        )
+        .fromTo(`.hero__scroll`, { opacity: 0 }, { opacity: 1, duration: 1 }, 1.1),
+      e && warmRest()));
+}
+var pendingSplits = [];
+function revealSplit(e) {
+  let t = splitLines(e);
+  (gsap.set(e, { visibility: `visible` }),
+    gsap.from(t.lines, {
+      yPercent: 115,
+      rotate: 2.5,
+      transformOrigin: `left bottom`,
+      duration: 1.4,
+      ease: EASE,
+      stagger: 0.1,
+      scrollTrigger: { trigger: e, start: `top 88%` },
+    }));
+}
+function revealPending() {
+  !reduceMotion &&
+    pageCtx &&
+    pageCtx.add(() => {
+      pendingSplits = pendingSplits.filter((e) => !e.getClientRects().length || (revealSplit(e), !1));
+    });
+}
+function initPage() {
+  cleanups = [];
+  let e = !!$(`[data-hero]`);
+  ((pageCtx = gsap.context(() => {
+    if (e) {
+      let e = $(`[data-hero]`);
+      (gsap.set(`.hero__actions .btn`, { opacity: 0 }),
+        (hero = createHero(e, { reduce: reduceMotion })),
+        reduceMotion ||
+          gsap
+            .timeline({ scrollTrigger: { trigger: e, start: `top top`, end: `bottom top`, scrub: !0 } })
+            .to(`[data-hero-stage]`, { yPercent: 18, scale: 1.08, ease: `none` }, 0)
+            .to(`[data-hero-content]`, { yPercent: -14, opacity: 0, ease: `none` }, 0));
+    }
+    let t = $(`[data-header]`),
+      n = $(`.manifesto`),
+      r = (e, r) => {
+        (t.classList.toggle(`is-solid`, e > 80),
+          t.classList.toggle(
+            `is-hidden`,
+            n
+              ? n.getBoundingClientRect().bottom > window.innerHeight * 0.5
+              : e > 500 && r === 1 && !root.classList.contains(`menu-open`),
+          ));
+      };
+    if (
+      (ScrollTrigger.create({
+        start: 0,
+        end: `max`,
+        onUpdate: (e) => r(e.scroll(), e.direction),
+        onRefresh: (e) => r(e.scroll(), 0),
+      }),
+      r(window.scrollY, 0),
+      gsap.to(`.progress`, { scaleX: 1, ease: `none`, scrollTrigger: { start: 0, end: `max`, scrub: 0.3 } }),
+      reduceMotion)
+    ) {
+      gsap.set(`[data-split],[data-fade],[data-stagger] > *`, { visibility: `visible` });
+      return;
+    }
+    ((pendingSplits = []),
+      $$(`[data-split]`).forEach((e) => {
+        e.getClientRects().length ? revealSplit(e) : pendingSplits.push(e);
+      }),
+      $$(`[data-fade]`).forEach((e) => {
+        gsap.fromTo(
+          e,
+          { y: 36, autoAlpha: 0 },
+          { y: 0, autoAlpha: 1, duration: 1.2, ease: EASE, scrollTrigger: { trigger: e, start: `top 90%` } },
+        );
+      }),
+      $$(`[data-stagger]`).forEach((e) => {
+        gsap.fromTo(
+          e.children,
+          { y: 44, autoAlpha: 0 },
+          {
+            y: 0,
+            autoAlpha: 1,
+            duration: 1.1,
+            ease: EASE,
+            stagger: 0.09,
+            scrollTrigger: { trigger: e, start: `top 86%` },
+          },
+        );
+      }));
+    let i = 0;
+    ($$(`[data-img-reveal]`).forEach((e) => {
+      let t = e.closest(`[data-acervo-track] > *`),
+        n = t ? [...t.parentElement.children].indexOf(t) : i++,
+        r = $(`img, video`, e),
+        a = gsap.timeline({ scrollTrigger: { trigger: e, start: `top 85%` } });
+      (a.fromTo(
+        e,
+        { clipPath: `inset(100% 0% 0% 0%)` },
+        { clipPath: `inset(0% 0% 0% 0%)`, duration: 1.5, ease: `expo.inOut`, delay: (n % 3) * 0.12 },
+        0,
+      ),
+        r &&
+          a.fromTo(
+            r,
+            { scale: 1.35, transition: `none` },
+            { scale: 1, duration: 2, ease: EASE, clearProps: `transform,transition` },
+            0.15,
+          ));
+    }),
+      $$(`[data-parallax]`).forEach((e) => {
+        gsap.fromTo(
+          e,
+          { yPercent: -12 },
+          {
+            yPercent: 0,
+            ease: `none`,
+            scrollTrigger: { trigger: e.parentElement, start: `top bottom`, end: `bottom top`, scrub: !0 },
+          },
+        );
+      }),
+      $$(`[data-words]`).forEach((e) => {
+        let t = SplitText.create(e, { type: `words` });
+        gsap.fromTo(
+          t.words,
+          { opacity: 0.12 },
+          {
+            opacity: 1,
+            ease: `none`,
+            stagger: 0.08,
+            scrollTrigger: { trigger: e, start: `top 82%`, end: `bottom 45%`, scrub: 0.6 },
+          },
+        );
+      }),
+      $$(`[data-marquee]`).forEach((e, t) => {
+        let n = $(`.marquee__track`, e),
+          r = t % 2 ? 1 : -1,
+          i = gsap.fromTo(
+            n,
+            { xPercent: r === -1 ? 0 : -50 },
+            { xPercent: r === -1 ? -50 : 0, duration: Number(e.dataset.marquee) || 38, ease: `none`, repeat: -1 },
+          );
+        ScrollTrigger.create({
+          trigger: e,
+          start: `top bottom`,
+          end: `bottom top`,
+          onUpdate: (e) => {
+            let t = gsap.utils.clamp(-6, 6, e.getVelocity() / 260);
+            (gsap.to(i, { timeScale: (t < 0 ? -1 : 1) * (1 + Math.abs(t)), duration: 0.3, overwrite: !0 }),
+              gsap.to(i, { timeScale: t < 0 ? -1 : 1, duration: 1.2, delay: 0.3 }));
+          },
+        });
+      }));
+    let a = $(`[data-bento]`);
+    (a &&
+      (gsap.fromTo(
+        a.children,
+        { y: 70, autoAlpha: 0, scale: 0.96 },
+        {
+          y: 0,
+          autoAlpha: 1,
+          scale: 1,
+          duration: 1.3,
+          ease: EASE,
+          stagger: { each: 0.09, from: `start` },
+          scrollTrigger: { trigger: a, start: `top 80%` },
+        },
+      ),
+      $$(`.tile--media .tile__media`, a).forEach((e) => {
+        gsap.fromTo(
+          e,
+          { scale: 1.3 },
+          { scale: 1, duration: 2.2, ease: EASE, scrollTrigger: { trigger: e, start: `top 85%` } },
+        );
+      })),
+      $$(`[data-count]`).forEach((e) => {
+        let t = Number(e.dataset.count),
+          n = { v: 0 };
+        gsap.to(n, {
+          v: t,
+          duration: 2.2,
+          ease: `power3.out`,
+          onUpdate: () => {
+            e.textContent = Math.round(n.v);
+          },
+          scrollTrigger: { trigger: e, start: `top 88%` },
+        });
+      }));
+    let o = $(`[data-footer-logo] svg`);
+    (o &&
+      gsap.fromTo(
+        o,
+        { yPercent: 105 },
+        { yPercent: 0, duration: 1.8, ease: EASE, scrollTrigger: { trigger: o.parentElement, start: `top 96%` } },
+      ),
+      $(`.cta__bg img`) &&
+        gsap.fromTo(
+          `.cta__bg`,
+          { scale: 1.25 },
+          {
+            scale: 1,
+            ease: `none`,
+            scrollTrigger: { trigger: `.cta`, start: `top bottom`, end: `bottom bottom`, scrub: !0 },
+          },
+        ));
+  })),
+    bindAcervo(),
+    bindPressMore(),
+    bindPrints(),
+    bindBriefing(),
+    bindVideos(),
+    reduceMotion ||
+      ((media = gsap.matchMedia()),
+      media.add(`all`, () => {
+        let e = $(`[data-voices-pin]`);
+        if (!e) return;
+        let t = $$(`[data-voice]`, e),
+          n = $$(`[data-voice-img]`, e),
+          r = $(`[data-voice-n]`, e),
+          i = gsap.timeline({
+            scrollTrigger: {
+              trigger: e,
+              start: `top top`,
+              end: () => `+=${t.length * 110}%`,
+              pin: !0,
+              scrub: 0.7,
+              invalidateOnRefresh: !0,
+              refreshPriority: 1,
+            },
+          });
+        (t.forEach((e, a) => {
+          let o = SplitText.create($(`[data-voice-q]`, e), { type: `words` }).words,
+            s = $(`.voice__who`, e);
+          (gsap.set(o, { opacity: 0.12 }),
+            a > 0 &&
+              i
+                .set(e, { visibility: `visible` })
+                .fromTo(
+                  n[a],
+                  { clipPath: `inset(0% 0% 100% 0%)` },
+                  { clipPath: `inset(0% 0% 0% 0%)`, duration: 0.6, ease: `power2.inOut` },
+                )
+                .fromTo($(`img`, n[a]), { scale: 1.3 }, { scale: 1, duration: 0.6, ease: `power2.out` }, `<`)
+                .add(() => {
+                  r.textContent = String(a + 1).padStart(2, `0`);
+                }, `<`)
+                .fromTo(e, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3, ease: `power2.out` }, `<0.2`),
+            i
+              .to(o, { opacity: 1, duration: 0.5, stagger: 0.05, ease: `none` })
+              .fromTo(s, { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.3 }, `-=0.3`),
+            a < t.length - 1
+              ? i.to(e, { opacity: 0, y: -40, duration: 0.3, ease: `power2.in` }, `+=0.35`).add(() => {
+                  r.textContent = String(a + 1).padStart(2, `0`);
+                })
+              : i.to({}, { duration: 0.4 }));
+        }),
+          gsap.fromTo(
+            `.voices__mark`,
+            { yPercent: -20, rotate: -8 },
+            {
+              yPercent: 20,
+              rotate: 8,
+              ease: `none`,
+              scrollTrigger: { trigger: e, start: `top bottom`, end: () => `+=${t.length * 110 + 100}%`, scrub: !0 },
+            },
+          ));
+      }),
+      ScrollTrigger.sort(),
+      ScrollTrigger.refresh(),
+      finePointer && bindMagnetic()));
+}
+function on(e, t, n, r) {
+  (e.addEventListener(t, n, r), cleanups.push(() => e.removeEventListener(t, n, r)));
+}
+function bindAcervo() {
+  let e = $(`[data-acervo-track]`),
+    t = $(`[data-acervo-prev]`),
+    n = $(`[data-acervo-next]`);
+  if (!e || !t || !n) return;
+  let r = (t) => {
+      let n = e.firstElementChild,
+        r = parseFloat(getComputedStyle(e).columnGap) || 0;
+      e.scrollBy({ left: t * (n.offsetWidth + r), behavior: reduceMotion ? `auto` : `smooth` });
+    },
+    i = () => {
+      ((t.disabled = e.scrollLeft < 4), (n.disabled = e.scrollLeft > e.scrollWidth - e.clientWidth - 4));
+    };
+  (on(t, `click`, () => r(-1)),
+    on(n, `click`, () => r(1)),
+    on(e, `scroll`, i, { passive: !0 }),
+    on(window, `resize`, i),
+    i());
+  let a = null,
+    o = !1,
+    s = 0,
+    c = () => {
+      (clearTimeout(s), e.classList.remove(`is-dragging`));
+    };
+  (on(e, `dragstart`, (e) => e.preventDefault()),
+    on(e, `pointerdown`, (t) => {
+      t.pointerType === `mouse` &&
+        t.button === 0 &&
+        (clearTimeout(s), (a = { x: t.clientX, left: e.scrollLeft }), (o = !1));
+    }),
+    on(e, `pointermove`, (t) => {
+      if (!a) return;
+      let n = t.clientX - a.x;
+      (!o && Math.abs(n) < 6) ||
+        (o || ((o = !0), e.classList.add(`is-dragging`), e.setPointerCapture(t.pointerId)),
+        (e.scrollLeft = a.left - n));
+    }));
+  let l = (t) => {
+    if (!a) return;
+    let n = a;
+    if (((a = null), !o)) return;
+    let r = t.clientX - n.x,
+      i = e.firstElementChild.offsetWidth + (parseFloat(getComputedStyle(e).columnGap) || 0),
+      l = Math.round(n.left / i),
+      u = Math.round(e.scrollLeft / i);
+    u === l && Math.abs(r) > 60 && (u += r < 0 ? 1 : -1);
+    let d = e.scrollWidth - e.clientWidth;
+    (e.scrollTo({ left: Math.min(d, Math.max(0, u * i)), behavior: reduceMotion ? `auto` : `smooth` }),
+      (s = setTimeout(c, 600)));
+  };
+  (on(e, `pointerup`, l),
+    on(e, `pointercancel`, l),
+    on(e, `pointerleave`, (e) => {
+      o || l(e);
+    }),
+    on(
+      e,
+      `click`,
+      (e) => {
+        o && ((o = !1), e.preventDefault(), e.stopPropagation());
+      },
+      !0,
+    ));
+}
+function bindBriefing() {
+  let e = $(`[data-briefing]`);
+  e &&
+    on(e, `submit`, (t) => {
+      t.preventDefault();
+      let n = [...new FormData(e)].filter(([, e]) => e.trim()).map(([e, t]) => `${e}: ${t.trim()}`),
+        r = `https://wa.me/5511994172307?text=${encodeURIComponent(
+          [`Olá! Vim pelo site da Luciana Mantel e quero enviar um briefing.`, ``, ...n].join(`
+`),
+        )}`,
+        i = window.open(r, `_blank`);
+      (i ? (i.opener = null) : (window.location.href = r),
+        ($(`[data-briefing-ok]`, e).hidden = !1),
+        ScrollTrigger.refresh());
+    });
+}
+function bindPressMore() {
+  let e = $(`[data-press-more]`),
+    t = $(`#press-more`);
+  e &&
+    t &&
+    on(e, `click`, () => {
+      ((t.hidden = !1),
+        e.setAttribute(`aria-expanded`, `true`),
+        (e.hidden = !0),
+        $(`a`, t)?.focus({ preventScroll: !0 }),
+        lenis?.resize(),
+        ScrollTrigger.refresh());
+    });
+}
+function bindPrints() {
+  $$(`[data-print-open]`).forEach((e) => {
+    let t = $(`[data-print="${e.dataset.printOpen}"]`);
+    t &&
+      (on(e, `click`, () => {
+        (t.showModal(), (t.scrollTop = 0), lenis?.stop());
+      }),
+      on(t, `click`, (e) => {
+        (e.target === t || e.target.closest(`[data-print-close]`)) && t.close();
+      }),
+      on(t, `close`, () => lenis?.start()));
+  });
+}
+function bindVideos() {
+  let e = new IntersectionObserver(
+    (e) => {
+      e.forEach((e) => {
+        let t = e.target;
+        e.isIntersecting ? t.play().catch(() => {}) : t.pause();
+      });
+    },
+    { rootMargin: `100px` },
+  );
+  ($$(`video[data-autoplay]`).forEach((t) => e.observe(t)),
+    cleanups.push(() => e.disconnect()),
+    $$(`[data-hover-video]`).forEach((e) => {
+      let t = e.closest(`.work`);
+      (on(t, `mouseenter`, () => {
+        e.play()
+          .then(() => e.classList.add(`is-playing`))
+          .catch(() => {});
+      }),
+        on(t, `mouseleave`, () => {
+          (e.classList.remove(`is-playing`), e.pause());
+        }));
+    }));
+}
+function bindMagnetic() {
+  $$(`[data-magnetic]`).forEach((e) => {
+    (on(e, `mousemove`, (t) => {
+      let n = e.getBoundingClientRect();
+      gsap.to(e, {
+        x: (t.clientX - n.left - n.width / 2) * 0.28,
+        y: (t.clientY - n.top - n.height / 2) * 0.4,
+        duration: 0.5,
+        ease: `power3.out`,
+      });
+    }),
+      on(e, `mouseleave`, () => gsap.to(e, { x: 0, y: 0, duration: 1, ease: `elastic.out(1, 0.4)` })));
+  });
+}
+function destroyPage() {
+  (cleanups.forEach((e) => e()),
+    (cleanups = []),
+    hero?.destroy(),
+    (hero = null),
+    media?.revert(),
+    pageCtx?.revert(),
+    ScrollTrigger.getAll().forEach((e) => e.kill()),
+    toggleMenu(!1));
+}
+function openGate() {
+  let e = $(`[data-gate]`);
+  if (!e) return Promise.resolve(!1);
+  (root.classList.add(`gate-open`), lenis?.stop());
+  let t = $$(`[data-perfil]`, e);
+  return (
+    gsap.fromTo(t, { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 1.1, ease: EASE, stagger: 0.12 }),
+    setTimeout(() => t[0]?.focus({ preventScroll: !0 }), 300),
+    new Promise((n) => {
+      let r = (r) => {
+        let i = r.currentTarget.dataset.perfil;
+        t.forEach((e) => {
+          e.onclick = null;
+        });
+        try {
+          sessionStorage.setItem(PERFIL_KEY, i);
+        } catch {}
+        (root.setAttribute(`data-perfil`, i),
+          window.dataLayer?.push({ event: `escolha_perfil`, perfil: i }),
+          window.scrollTo(0, 0),
+          lenis?.scrollTo(0, { immediate: !0, force: !0 }),
+          gsap.to(e, {
+            clipPath: `inset(0% 0% 100% 0%)`,
+            duration: +!reduceMotion,
+            ease: `expo.inOut`,
+            onComplete: () => {
+              (root.classList.toggle(`gate-open`, !1), gsap.set(e, { clearProps: `clipPath` }), lenis?.start(), n(!0));
+            },
+          }));
+      };
+      t.forEach((e) => {
+        e.onclick = r;
+      });
+    })
+  );
+}
+async function enterPage(e) {
+  $(`[data-gate]`) && !getPerfil()
+    ? (await openGate(), revealPending(), lenis?.resize(), ScrollTrigger.refresh(), playIntro({ instant: !0 }))
+    : playIntro(e);
+}
+function bindTrocarPerfil() {
+  $$(`[data-trocar-perfil]`).forEach((e) =>
+    on(e, `click`, (e) => {
+      try {
+        sessionStorage.setItem(PERFIL_KEY, ``);
+      } catch {}
+      $(`[data-gate]`) && (e.preventDefault(), toggleMenu(!1), enterPage({ instant: !0 }));
+    }),
+  );
+}
+var firstLoad = !0;
+async function onPageLoad() {
+  syncRoot();
+  try {
+    await document.fonts.ready;
+  } catch {}
+  (initPage(),
+    !firstLoad && !location.hash && (window.scrollTo(0, 0), lenis?.scrollTo(0, { immediate: !0, force: !0 })),
+    lenis?.resize(),
+    ScrollTrigger.refresh(),
+    bindTrocarPerfil(),
+    firstLoad ? ((firstLoad = !1), runPreloader(enterPage)) : enterPage({ instant: !0 }));
+}
+(initLenis(),
+  document.addEventListener(`astro:before-swap`, destroyPage),
+  document.addEventListener(`astro:after-swap`, syncRoot),
+  document.addEventListener(`astro:page-load`, onPageLoad));

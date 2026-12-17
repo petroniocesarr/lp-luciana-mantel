@@ -1,0 +1,16 @@
+---
+import faq from '../../data/faq.json';
+
+// Atalhos da Home para uma categoria da Central de dúvidas
+interface Props {
+  perfil: 'imovel' | 'projeto';
+}
+const b = import.meta.env.BASE_URL;
+const categorias = faq.find((p) => p.id === Astro.props.perfil)!.categorias;
+---
+
+<nav class="faq__atalhos" aria-label="Categorias de dúvidas" data-fade>
+  {categorias.map((c) => (
+    <a href={`${b}duvidas/#${c.id}`}>{c.titulo}</a>
+  ))}
+</nav>

@@ -1,0 +1,11 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Luciana Mantel",
+    "description": "Mais de 1.000 casas de alto padrão para publicidade, filmes, editoriais e eventos em todo o Brasil.",
+    "url": "https://www.lucianamantel.com.br/",
+    "areaServed": ["São Paulo", "Rio de Janeiro", "Brasil"],
+    "sameAs": ["https://www.instagram.com/luciana.mantel"]
+  }
+]

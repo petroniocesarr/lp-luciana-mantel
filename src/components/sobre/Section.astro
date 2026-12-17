@@ -1,0 +1,37 @@
+---
+const b = import.meta.env.BASE_URL;
+---
+
+<section class="section about">
+  <div class="wrap">
+    <div class="about__brand">
+      <p class="eyebrow" data-fade>
+        Sobre
+      </p>
+      <h1 class="h2" data-split>
+        Boutique de Casas <em style="white-space:nowrap">Luciana Mantel</em>
+      </h1>
+      <p data-fade>
+        A Boutique de Casas Luciana Mantel é especializada na locação de casas de alto padrão para filmagens,
+        publicidade, editoriais e eventos de marca. São mais de 1.000 imóveis em São Paulo, no Rio de Janeiro e em todo
+        o Brasil.
+      </p>
+    </div>
+    <div class="about__grid">
+      <div class="about__photo" data-img-reveal>
+        <img
+          src={`${b}media/img/luciana-retrato-rosa.webp`}
+          alt="Luciana Mantel sorrindo, de camisa rosa, sentada em uma poltrona de madeira"
+          width="1400"
+          height="1540"
+        />
+      </div>
+      <div class="about__text">
+        <h2 class="h2" data-split>
+          Quem está por trás <em>da marca</em>
+        </h2>
+        <p data-fade>Luciana Mantel é a fundadora da Boutique de Casas Luciana Mantel.</p>
+      </div>
+    </div>
+  </div>
+</section>

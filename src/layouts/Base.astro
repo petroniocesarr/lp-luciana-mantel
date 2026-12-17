@@ -1,0 +1,76 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import '../styles/global.css';
+import Preloader from '../components/estrutura/Preloader.astro';
+import Ambient from '../components/estrutura/Ambient.astro';
+import Grain from '../components/estrutura/Grain.astro';
+import Progress from '../components/estrutura/Progress.astro';
+import Header from '../components/estrutura/Header.astro';
+import Menu from '../components/estrutura/Menu.astro';
+import Footer from '../components/estrutura/Footer.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  path?: string;
+  jsonLd?: unknown;
+}
+const { title, description, path = '', jsonLd } = Astro.props;
+const b = import.meta.env.BASE_URL;
+const dominio = 'https://www.lucianamantel.com.br/';
+const url = dominio + path;
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <!-- Versão de revisão: remover na publicação definitiva -->
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={url} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={dominio + 'media/img/lm18.webp'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href={`${b}fonts/axiforma-regular.woff2`} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={`${b}fonts/axiforma-light.woff2`} as="font" type="font/woff2" crossorigin />
+    <script is:inline>
+      (function () {
+        var h = document.documentElement;
+        h.classList.add('js');
+        try {
+          if (sessionStorage.getItem('lm-seen')) h.classList.add('is-skip');
+          // Perfil escolhido na tela de entrada: adapta a página antes de pintar
+          var perfil = sessionStorage.getItem('lm-perfil');
+          if (perfil) h.setAttribute('data-perfil', perfil);
+          else if (document.currentScript && document.currentScript.dataset.home) h.classList.add('gate-open');
+        } catch (e) {}
+      })();
+    </script>
+    {jsonLd && <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />}
+    <slot name="head" />
+    <ClientRouter />
+  </head>
+  <body>
+    <Preloader />
+    <Ambient />
+    <Grain />
+    <Progress />
+    <Header />
+    <Menu />
+    <main>
+      <slot />
+    </main>
+    <Footer />
+    <slot name="fim" />
+    <script>
+      import '../scripts/main.js';
+    </script>
+  </body>
+</html>

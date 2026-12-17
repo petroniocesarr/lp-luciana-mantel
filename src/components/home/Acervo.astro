@@ -1,0 +1,106 @@
+---
+const b = import.meta.env.BASE_URL;
+---
+
+<section class="acervo" data-acervo aria-labelledby="acervo-t">
+  <div class="acervo__head">
+    <div class="section__head" style="margin-bottom:0">
+      <p class="eyebrow" data-fade>
+        <span data-num></span> O acervo
+      </p>
+      <h2 class="h2 acervo__titulo" id="acervo-t" data-split>
+        Um acervo, <em>mil possibilidades</em>.
+      </h2>
+      <p class="lead" data-fade>
+        Apartamentos, casas na cidade, casas de praia, casas de campo, sítios e fazendas para locação em filmagens,
+        shootings e eventos de marca.
+      </p>
+    </div>
+    <div class="acervo__nav">
+      <button
+        type="button"
+        class="acervo__arrow acervo__arrow--prev"
+        data-acervo-prev
+        aria-label="Ver imóveis anteriores"
+      >
+        <i></i>
+      </button>
+      <button type="button" class="acervo__arrow" data-acervo-next aria-label="Ver próximos imóveis">
+        <i></i>
+      </button>
+    </div>
+  </div>
+  <div class="acervo__track" data-acervo-track data-lenis-prevent-horizontal>
+    <a class="work" href={`${b}imoveis/`}>
+      <div class="work__media" data-img-reveal>
+        <img
+          src={`${b}media/img/lm27.webp`}
+          alt="Apartamento de pé-direito duplo com mezanino metálico, sofá amarelo e vista para a cidade"
+          width="1376"
+          height="768"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <h3 class="work__name">Apartamentos</h3>
+    </a>
+    <a class="work" href={`${b}imoveis/`}>
+      <div class="work__media" data-img-reveal>
+        <img
+          src={`${b}media/img/lm17.webp`}
+          alt="Casa em concreto e brises de madeira iluminada ao entardecer, com raia e palmeira"
+          width="1376"
+          height="768"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <h3 class="work__name">Casas na cidade</h3>
+    </a>
+    <a class="work" href={`${b}imoveis/`}>
+      <div class="work__media" data-img-reveal>
+        <img
+          src={`${b}media/img/lm30.webp`}
+          alt="Piscina de pedra verde com borda infinita de frente para o mar e coqueiros"
+          width="1376"
+          height="768"
+          loading="lazy"
+          decoding="async"
+        />
+        <video data-hover-video muted loop playsinline preload="none" src={`${b}media/video/lm30.mp4`}></video>
+      </div>
+      <h3 class="work__name">Casas de praia</h3>
+    </a>
+    <a class="work" href={`${b}imoveis/`}>
+      <div class="work__media" data-img-reveal>
+        <img
+          src={`${b}media/img/lm26.webp`}
+          alt="Casa térrea de madeira no alto de um morro, entre colinas verdes"
+          width="1376"
+          height="768"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <h3 class="work__name">Casas de campo</h3>
+    </a>
+    <a class="work" href={`${b}imoveis/`}>
+      <div class="work__media" data-img-reveal>
+        <img
+          src={`${b}media/img/lm02.webp`}
+          alt="Vista aérea de fazenda com ciprestes, gramado e piscina geométrica"
+          width="1376"
+          height="768"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <h3 class="work__name">Sítios e fazendas</h3>
+    </a>
+  </div>
+  <div class="acervo__foot" data-fade>
+    <a class="btn btn--solid" href={`${b}imoveis/`} data-magnetic>
+      Ver todas as locações <i class="btn__arrow"></i>
+    </a>
+  </div>
+</section>
