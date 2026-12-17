@@ -828,17 +828,18 @@ html.menu-open .burger i:nth-child(2) {
   text-shadow: 0 2px 22px #0000008c;
   gap: clamp(1.35rem, 2vw, 1.9rem);
   width: 100%;
-  max-width: 52rem;
+  max-width: 62rem;
   display: grid;
 }
 .hero__text .lead {
   color: var(--white);
-  max-width: none;
+  text-wrap: balance;
+  max-width: 40rem;
   font-weight: 400;
   line-height: 1.55;
 }
 .hero__text .lead span,
-/* Assinatura acima do título: "Boutique de Casas" tem a largura da palavra "Luciana" da logo */
+/* Logo acima do título */
 .hero__marca {
   font-family: var(--serif);
   text-shadow: 0 2px 22px #0000008c;
@@ -846,16 +847,6 @@ html.menu-open .burger i:nth-child(2) {
   font-size: clamp(2.1rem, 2.9vw, 3rem);
   font-weight: 400;
   line-height: 1;
-}
-.hero__marca > span:first-child {
-  letter-spacing: -0.005em;
-  white-space: nowrap;
-  font-size: 0.475em;
-  line-height: 1.1;
-  display: block;
-}
-.hero__marca .logo-linha {
-  margin-top: 0.2em;
 }
 .hero__title {
   letter-spacing: -0.02em;
