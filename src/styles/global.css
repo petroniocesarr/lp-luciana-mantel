@@ -3468,3 +3468,20 @@ html[data-perfil='tem'] [data-caminho='tem'] {
     display: none;
   }
 }
+/* Retrato: a moldura tem a proporção da foto, então nada é cortado */
+.nome .about__grid {
+  align-items: center;
+}
+.nome .about__photo {
+  aspect-ratio: 1400 / 1540;
+  height: auto;
+  min-height: 0;
+}
+.nome .about__photo img {
+  object-position: 50% 50%;
+}
+@media (width<=75rem) {
+  .header .sound__label {
+    display: none;
+  }
+}
