@@ -1,0 +1,53 @@
+---
+import { linkBriefing, producoes } from '../../data/contatos';
+const b = import.meta.env.BASE_URL;
+---
+
+<section class="section how" id="conte-a-cena" aria-labelledby="cena-t" data-so="quer">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow" data-fade>
+        <span data-num></span> Conte a cena
+      </p>
+      <h2 class="h2" id="cena-t" data-split>
+        Conte a cena.
+        <br />
+        <em>A casa a gente encontra.</em>
+      </h2>
+    </div>
+    <ol class="passos passos--4" data-stagger>
+      <li>
+        <b>01</b>
+        <p>
+          Envie o briefing, as datas e as referências pelo WhatsApp{' '}
+          <a href={linkBriefing} target="_blank" rel="noopener">
+            {producoes.visivel}
+          </a>
+          .
+        </p>
+      </li>
+      <li>
+        <b>02</b>
+        <p>Receba opções certeiras para o seu projeto.</p>
+      </li>
+      <li>
+        <b>03</b>
+        <p>Visite e aprove. Nosso assistente acompanha todo o processo.</p>
+      </li>
+      <li>
+        <b>04</b>
+        <p>
+          <em>Tudo isso, sem custo!</em> Com a Luciana Mantel, você paga somente a locação.
+        </p>
+      </li>
+    </ol>
+    <div class="passos__cta" data-fade>
+      <a class="btn btn--solid" href={linkBriefing} target="_blank" rel="noopener" data-magnetic>
+        Enviar briefing <i class="btn__arrow"></i>
+      </a>
+      <a class="btn" href={`${b}imoveis/`} data-magnetic>
+        Explorar locações <i class="btn__arrow"></i>
+      </a>
+    </div>
+  </div>
+</section>

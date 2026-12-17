@@ -1,12 +1,48 @@
 ---
 import Base from '../layouts/Base.astro';
-import QuestionsHero from '../components/privacidade/QuestionsHero.astro';
+import { email } from '../data/contatos';
 ---
 
 <Base
   title="Política de privacidade | Luciana Mantel"
-  description="Política de privacidade da Boutique de Casas Luciana Mantel."
+  description="Como a Luciana Mantel trata os dados de quem usa este site."
   path="privacidade/"
 >
-  <QuestionsHero />
+  <article class="texto wrap">
+    <h1 class="h2">Política de privacidade</h1>
+    <p>
+      Esta política explica como a Luciana Mantel Casas Conceito Ltda. (CNPJ 28.964.860/0001-64) trata os dados de quem
+      usa este site, de acordo com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).
+    </p>
+    <h2>Quais dados coletamos</h2>
+    <p>
+      Os dados que você envia pelos formulários e pelo WhatsApp, como nome, telefone, e-mail, empresa, informações do
+      projeto e, no caso de proprietários, as informações e fotos do imóvel. Também coletamos dados de navegação por
+      cookies e por ferramentas de análise e de anúncios, como as do Google e da Meta.
+    </p>
+    <h2>Para que usamos</h2>
+    <p>
+      Para responder ao seu contato, apresentar imóveis, organizar as locações, melhorar o site e mostrar anúncios mais
+      relevantes.
+    </p>
+    <h2>Com quem compartilhamos</h2>
+    <p>
+      As fotos e as características do imóvel são apresentadas a clientes interessados na locação, sem o endereço e sem
+      os dados pessoais do proprietário. Também usamos fornecedores de tecnologia que guardam esses dados em nosso nome.
+      Não vendemos dados pessoais.
+    </p>
+    <h2>Por quanto tempo guardamos</h2>
+    <p>Pelo tempo necessário para atender ao seu pedido, cumprir os contratos de locação e as obrigações legais.</p>
+    <h2>Seus direitos</h2>
+    <p>
+      Você pode pedir acesso, correção ou exclusão dos seus dados, e retirar o seu consentimento, a qualquer momento.
+    </p>
+    <h2>Contato</h2>
+    <p>
+      <a href={`mailto:${email}`}>{email}</a>
+    </p>
+    <p>
+      <small>Atualizada em dezembro de 2026.</small>
+    </p>
+  </article>
 </Base>

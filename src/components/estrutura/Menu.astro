@@ -1,4 +1,5 @@
 ---
+import { linkBriefing, linkCadastro } from '../../data/contatos';
 const b = import.meta.env.BASE_URL;
 ---
 
@@ -10,8 +11,8 @@ const b = import.meta.env.BASE_URL;
     <a class="menu__link" href={`${b}imoveis/`}>
       <span>Imóveis</span>
     </a>
-    <a class="menu__link" href={`${b}sobre/`}>
-      <span>Sobre</span>
+    <a class="menu__link" href={`${b}#por-tras-do-nome`}>
+      <span>Por trás do nome</span>
     </a>
     <a class="menu__link" href={`${b}duvidas/`}>
       <span>Dúvidas</span>
@@ -20,32 +21,20 @@ const b = import.meta.env.BASE_URL;
       <span>Contato</span>
     </a>
     <a class="menu__perfil" href={b} data-trocar-perfil hidden>
-      Trocar perfil: <b data-so="tem">Tenho uma casa</b>
-      <b data-so="quer">Quero uma casa</b>
+      Trocar perfil: <b data-so="tem">Tenho um imóvel</b>
+      <b data-so="quer">Preciso de um imóvel</b>
     </a>
   </nav>
   <div class="menu__foot">
-    <a
-      class="btn btn--destaque"
-      href="https://wa.me/5511994172307?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Luciana%20Mantel%20e%20quero%20enviar%20um%20briefing."
-      target="_blank"
-      rel="noopener"
-      data-so="quer"
-    >
+    <a class="btn btn--destaque" href={linkBriefing} target="_blank" rel="noopener" data-so="quer">
       Enviar briefing <i class="btn__arrow"></i>
     </a>
-    <a
-      class="btn btn--destaque"
-      href="https://wa.me/5511976115218?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Luciana%20Mantel%20e%20quero%20apresentar%20minha%20casa."
-      target="_blank"
-      rel="noopener"
-      data-so="tem"
-    >
-      Quero apresentar minha casa <i class="btn__arrow"></i>
+    <a class="btn btn--destaque" href={linkCadastro} target="_blank" rel="noopener" data-so="tem">
+      Quero cadastrar meu imóvel <i class="btn__arrow"></i>
     </a>
     <p class="plaque">
       <b>CRECI SP 283520</b>
-      <i>/</i>São Paulo - Rio de Janeiro - Todo o Brasil
+      <i>/</i>Todo o Brasil
     </p>
   </div>
 </div>

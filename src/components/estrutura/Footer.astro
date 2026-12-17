@@ -1,4 +1,5 @@
 ---
+import { linkBriefing, linkCadastro } from '../../data/contatos';
 const b = import.meta.env.BASE_URL;
 ---
 
@@ -34,11 +35,10 @@ const b = import.meta.env.BASE_URL;
         </svg>
       </a>
       <p class="footer__lede">
-        Boutique de Casas Luciana Mantel
+        Boutique de Casas Luciana Mantel.
         <br />
-        Casas para publicidade, filmes,
-        <br />
-        editoriais e eventos em todo o Brasil.
+        Atendemos aos mercados publicitário, audiovisual
+        <br />e de eventos em todo o Brasil.
       </p>
     </div>
     <div>
@@ -51,7 +51,7 @@ const b = import.meta.env.BASE_URL;
           <a href={`${b}imoveis/`}>Imóveis</a>
         </li>
         <li>
-          <a href={`${b}sobre/`}>Sobre</a>
+          <a href={`${b}#por-tras-do-nome`}>Por trás do nome</a>
         </li>
         <li>
           <a href={`${b}duvidas/`}>Dúvidas</a>
@@ -65,32 +65,16 @@ const b = import.meta.env.BASE_URL;
       </ul>
     </div>
     <div>
-      <h3>Atuação</h3>
-      <ul>
-        <li>São Paulo</li>
-        <li>Rio de Janeiro</li>
-        <li>Todo o Brasil</li>
-      </ul>
-    </div>
-    <div>
       <h3>Contato</h3>
       <ul>
         <li data-so="quer">
-          <a
-            href="https://wa.me/5511994172307?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Luciana%20Mantel%20e%20quero%20enviar%20um%20briefing."
-            target="_blank"
-            rel="noopener"
-          >
+          <a href={linkBriefing} target="_blank" rel="noopener">
             Enviar briefing
           </a>
         </li>
         <li data-so="tem">
-          <a
-            href="https://wa.me/5511976115218?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Luciana%20Mantel%20e%20quero%20apresentar%20minha%20casa."
-            target="_blank"
-            rel="noopener"
-          >
-            Quero apresentar minha casa
+          <a href={linkCadastro} target="_blank" rel="noopener">
+            Quero cadastrar meu imóvel
           </a>
         </li>
         <li>
@@ -102,6 +86,6 @@ const b = import.meta.env.BASE_URL;
     </div>
   </div>
   <div class="footer__bottom">
-    <span>© 2026 Luciana Mantel · CRECI SP 283520</span>
+    <span>© 2027 Luciana Mantel · CRECI SP 283520</span>
   </div>
 </footer>

@@ -1,4 +1,5 @@
 ---
+import { linkBriefing } from '../../data/contatos';
 const b = import.meta.env.BASE_URL;
 ---
 
@@ -6,35 +7,24 @@ const b = import.meta.env.BASE_URL;
   <div class="cta__bg">
     <img
       data-parallax
-      src={`${b}media/img/lm08.webp`}
-      alt="Residência contemporânea à noite com grandes panos de vidro e interior iluminado"
+      src={`${b}media/img/lm30.webp`}
+      alt="Piscina de frente para o mar, com coqueiros e céu azul"
       loading="lazy"
     />
   </div>
   <div class="cta__inner">
-    <p class="eyebrow" data-fade>
-      <span data-num></span> Enviar briefing
-    </p>
     <h2 class="display cta__title" id="cta-t" data-split>
-      Conte a cena.
-      <br />
-      <em>A casa a gente encontra.</em>
+      Vamos <em>conversar?</em>
     </h2>
     <p class="lead" data-fade>
-      Roteiro, datas e referências: é tudo o que a Luciana Mantel precisa para começar.
+      Conte o que você precisa e a nossa equipe responde pelo WhatsApp.
     </p>
     <div class="cta__actions" data-fade>
-      <a class="btn" href={`${b}imoveis/`} data-magnetic>
-        Explorar locações <i class="btn__arrow"></i>
-      </a>
-      <a
-        class="btn btn--destaque"
-        href="https://wa.me/5511994172307?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Luciana%20Mantel%20e%20quero%20enviar%20um%20briefing."
-        target="_blank"
-        rel="noopener"
-        data-magnetic
-      >
+      <a class="btn btn--destaque" href={linkBriefing} target="_blank" rel="noopener" data-magnetic>
         Enviar briefing <i class="btn__arrow"></i>
+      </a>
+      <a class="btn btn--glass" href={`${b}imoveis/`} data-magnetic>
+        Explorar locações <i class="btn__arrow"></i>
       </a>
     </div>
   </div>

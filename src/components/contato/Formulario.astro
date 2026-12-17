@@ -1,12 +1,22 @@
-<div class="block">
-  <div class="wrap contact">
-    <section id="briefing" aria-labelledby="form-t">
+---
+import { email, instagram, producoes, proprietarios } from '../../data/contatos';
+---
+
+<div class="contato__caminhos">
+  <section class="block" id="briefing" aria-labelledby="form-t" data-caminho="quer">
+    <div class="wrap contact">
       <div class="block__head">
-        <h2 class="h2" id="form-t">
-          Enviar briefing
+        <p class="eyebrow" data-fade>
+          Preciso de um imóvel
+        </p>
+        <h2 class="h2" id="form-t" data-split>
+          Conte a cena. <em>A casa a gente encontra.</em>
         </h2>
+        <p class="lead" data-fade>
+          Briefing, datas e referências: é tudo o que precisamos para começar.
+        </p>
       </div>
-      <form class="form" data-briefing>
+      <form class="form" data-form data-whatsapp={producoes.numero} data-abertura="quero enviar um briefing.">
         <label>
           Seu nome
           <input name="Nome" autocomplete="name" required />
@@ -21,8 +31,8 @@
             <option value="">Escolha</option>
             <option>Publicidade</option>
             <option>Filme, série ou novela</option>
-            <option>Editorial ou shooting</option>
-            <option>Evento de marca</option>
+            <option>Fotos ou editorial</option>
+            <option>Evento</option>
             <option>Outro</option>
           </select>
         </label>
@@ -35,7 +45,7 @@
           <input name="Cidade ou região" />
         </label>
         <label class="form__full">
-          O que a casa precisa ter<textarea name="O que a casa precisa ter" rows="4"></textarea>
+          O que o imóvel precisa ter<textarea name="O que o imóvel precisa ter" rows="4"></textarea>
         </label>
         <label class="form__full">
           Referências (link), se tiver
@@ -51,63 +61,143 @@
         </label>
         <div class="form__full">
           <button type="submit" class="btn btn--solid">
-            Enviar briefing pelo WhatsApp <i class="btn__arrow"></i>
+            Enviar briefing <i class="btn__arrow"></i>
           </button>
         </div>
-        <p class="form__full form__ok" role="status" data-briefing-ok hidden>
-          Pronto! Seu briefing foi para o WhatsApp da Luciana Mantel.
+        <p class="form__full form__ok" role="status" data-form-ok hidden>
+          Seu briefing está pronto no WhatsApp. É só enviar a mensagem, e a nossa equipe fala com você por lá.
         </p>
       </form>
-    </section>
-    <div class="aside">
-      <section class="aside__card" aria-labelledby="casa-t">
-        <h2 class="h3" id="casa-t">
-          Tem uma casa?
-        </h2>
-        <p>
-          Apresente sua casa para a Luciana Mantel. Ela conhece cada canto e entende para que produções e eventos a casa
-          serve.
-        </p>
-        <a
-          class="btn btn--dark"
-          href="https://wa.me/5511976115218?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Luciana%20Mantel%20e%20quero%20apresentar%20minha%20casa."
-          target="_blank"
-          rel="noopener"
-        >
-          Quero apresentar minha casa <i class="btn__arrow"></i>
-        </a>
-      </section>
-      <section aria-labelledby="canais-t">
-        <h2 class="sr-only" id="canais-t">
-          Canais
-        </h2>
-        <ul class="channels">
-          <li>
-            <span>Produções e eventos</span>
-            <a href="https://wa.me/5511994172307" target="_blank" rel="noopener">
-              WhatsApp (11) 99417-2307
-            </a>
-          </li>
-          <li>
-            <span>Casas e proprietários</span>
-            <a href="https://wa.me/5511976115218" target="_blank" rel="noopener">
-              WhatsApp (11) 97611-5218
-            </a>
-          </li>
-          <li>
-            <span>Instagram</span>
-            <a href="https://www.instagram.com/luciana.mantel" target="_blank" rel="noopener">
-              @luciana.mantel
-            </a>
-          </li>
-          <li>
-            <span>Atuação</span>São Paulo - Rio de Janeiro - Todo o Brasil
-          </li>
-          <li>
-            <span>Registro</span>CRECI SP 283520
-          </li>
-        </ul>
-      </section>
     </div>
-  </div>
+  </section>
+
+  <section class="block" id="cadastro" aria-labelledby="cadastro-t" data-caminho="tem">
+    <div class="wrap contact">
+      <div class="block__head">
+        <p class="eyebrow" data-fade>
+          Tenho um imóvel
+        </p>
+        <h2 class="h2" id="cadastro-t" data-split>
+          Tem um imóvel <em>com cara de cena?</em>
+        </h2>
+        <p class="lead" data-fade>
+          Cadastrar não tem custo. Envie as fotos e a nossa curadoria avalia.
+        </p>
+      </div>
+      <form class="form" data-form data-whatsapp={proprietarios.numero} data-abertura="quero cadastrar meu imóvel.">
+        <label>
+          Seu nome
+          <input name="Nome" autocomplete="name" required />
+        </label>
+        <label>
+          WhatsApp
+          <input name="WhatsApp" type="tel" autocomplete="tel" required />
+        </label>
+        <label>
+          E-mail
+          <input name="E-mail" type="email" autocomplete="email" />
+        </label>
+        <label>
+          Você é
+          <select name="Você é" required>
+            <option value="">Escolha</option>
+            <option>Proprietário</option>
+            <option>Inquilino com autorização do proprietário</option>
+          </select>
+        </label>
+        <label>
+          Cidade e bairro
+          <input name="Cidade e bairro" required />
+        </label>
+        <label>
+          Tipo de imóvel
+          <select name="Tipo de imóvel" required>
+            <option value="">Escolha</option>
+            <option>Apartamento</option>
+            <option>Casa na cidade</option>
+            <option>Casa de praia</option>
+            <option>Casa de campo</option>
+            <option>Sítio ou fazenda</option>
+            <option>Outro</option>
+          </select>
+        </label>
+        <label>
+          O imóvel está
+          <select name="O imóvel está">
+            <option value="">Escolha</option>
+            <option>Mobiliado</option>
+            <option>Vazio</option>
+          </select>
+        </label>
+        <label>
+          Fica em condomínio?
+          <select name="Fica em condomínio">
+            <option value="">Escolha</option>
+            <option>Sim</option>
+            <option>Não</option>
+          </select>
+        </label>
+        <fieldset class="form__full">
+          <legend>Disponível para</legend>
+          <label>
+            <input type="checkbox" name="Disponível para" value="Fotos" /> Fotos
+          </label>
+          <label>
+            <input type="checkbox" name="Disponível para" value="Filmagens" /> Filmagens
+          </label>
+          <label>
+            <input type="checkbox" name="Disponível para" value="Eventos" /> Eventos
+          </label>
+        </fieldset>
+        <label class="form__full">
+          Como conheceu a Luciana Mantel?
+          <input name="Como conheceu a Luciana Mantel" />
+        </label>
+        <p class="form__full form__nota">Fotos do imóvel: envie na conversa do WhatsApp que abre em seguida.</p>
+        <div class="form__full">
+          <button type="submit" class="btn btn--solid">
+            Quero cadastrar meu imóvel <i class="btn__arrow"></i>
+          </button>
+        </div>
+        <p class="form__full form__ok" role="status" data-form-ok hidden>
+          Seu cadastro está pronto no WhatsApp. É só enviar a mensagem com as fotos, e a nossa curadoria avalia.
+        </p>
+      </form>
+    </div>
+  </section>
 </div>
+
+<section class="block" aria-labelledby="canais-t">
+  <div class="wrap">
+    <h2 class="sr-only" id="canais-t">
+      Canais
+    </h2>
+    <ul class="channels channels--linha">
+      <li>
+        <span>Produções e eventos</span>
+        <a href={producoes.link} target="_blank" rel="noopener">
+          WhatsApp {producoes.visivel}
+        </a>
+      </li>
+      <li>
+        <span>Proprietários</span>
+        <a href={proprietarios.link} target="_blank" rel="noopener">
+          WhatsApp {proprietarios.visivel}
+        </a>
+      </li>
+      <li>
+        <span>E-mail</span>
+        <a href={`mailto:${email}`}>{email}</a>
+      </li>
+      <li>
+        <span>Instagram</span>
+        <a href={instagram} target="_blank" rel="noopener">
+          @luciana.mantel
+        </a>
+      </li>
+      <li>
+        <span>Atendemos todo o Brasil</span>CRECI SP 283520
+      </li>
+    </ul>
+  </div>
+</section>

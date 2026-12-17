@@ -36,7 +36,7 @@ const busca = (q: string, r: string) =>
     </p>
   </div>
 
-  <div class="faq__perfis" role="group" aria-label="Escolha o seu caso">
+  <div class="faq__perfis" role="group" aria-label="Escolha o seu caminho">
     {faq.map((p) => (
       <button type="button" class="faq__perfil" data-faq-perfil={p.id} aria-pressed="false">
         <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -91,9 +91,8 @@ const busca = (q: string, r: string) =>
   </p>
   <section class="questions__cta">
     <h2 class="h2">Não encontrou a sua pergunta?</h2>
-    <p class="lead">Pergunte direto para a Luciana Mantel.</p>
-    <a class="btn btn--destaque" href={`${b}contato/#briefing`}>
-      Enviar uma pergunta <i class="btn__arrow"></i>
+    <a class="btn btn--destaque" href={`${b}contato/`}>
+      Fale com a Luciana Mantel <i class="btn__arrow"></i>
     </a>
   </section>
 </div>

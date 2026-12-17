@@ -1,0 +1,45 @@
+---
+const b = import.meta.env.BASE_URL;
+---
+
+<div id="por-tras-do-nome" class="nome">
+  <section class="section manifesto">
+    <p class="eyebrow" data-fade>
+      <span data-num></span> Boutique de Casas Luciana Mantel
+    </p>
+    <h2 class="manifesto__text" data-words>
+      Somos uma boutique de imóveis com uma curadoria assertiva e o propósito de conectar <em>os melhores imóveis</em>{' '}
+      aos mercados publicitário, audiovisual e de eventos, nacionais e internacionais. Modernos, clássicos,
+      contemporâneos, na praia e no campo: imóveis de todos os padrões e com as melhores oportunidades.
+    </h2>
+  </section>
+  <section class="section about" aria-labelledby="nome-t">
+    <div class="wrap about__grid">
+      <div class="about__photo" data-img-reveal>
+        <img
+          src={`${b}media/img/luciana-retrato-rosa.webp`}
+          alt="Luciana Mantel sorrindo, de camisa rosa, sentada em uma poltrona de madeira"
+          loading="lazy"
+          width="1400"
+          height="1540"
+        />
+        <p class="plaque about__badge">
+          <b>Luciana Mantel</b>
+        </p>
+      </div>
+      <div class="about__text">
+        <h2 class="h2" id="nome-t" data-split>
+          Por trás <em>do nome</em>
+        </h2>
+        <p data-fade>
+          Formada em Decoração pela Academia Brasileira de Artes, a empresária Luciana Mantelmacher se tornou peça-chave
+          na busca por imóveis de alto padrão para filmagens e eventos.
+        </p>
+        <p data-fade>
+          Com foco em repaginar o meio audiovisual, apresentou ao mercado um novo formato de trabalho, oferecendo aos
+          seus clientes os melhores imóveis do Brasil.
+        </p>
+      </div>
+    </div>
+  </section>
+</div>

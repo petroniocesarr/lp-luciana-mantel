@@ -1,14 +1,26 @@
 ---
 import Base from '../layouts/Base.astro';
-import PageHero from '../components/contato/PageHero.astro';
 import Formulario from '../components/contato/Formulario.astro';
+const b = import.meta.env.BASE_URL;
 ---
 
 <Base
-  title="Contato | Boutique de Casas Luciana Mantel"
-  description="Envie o briefing da sua produção ou evento e receba uma seleção de casas da Luciana Mantel. Não cobramos pela pesquisa."
+  title="Contato | Luciana Mantel"
+  description="Conte o que você precisa e a equipe da Luciana Mantel responde pelo WhatsApp."
   path="contato/"
 >
-  <PageHero />
+  <section class="page-hero">
+    <div class="page-hero__bg">
+      <img src={`${b}media/img/lm06.webp`} alt="" />
+    </div>
+    <div class="wrap">
+      <h1 class="display" data-split>
+        Vamos conversar?
+      </h1>
+      <p class="lead" data-fade>
+        Conte o que você precisa e a nossa equipe responde pelo WhatsApp.
+      </p>
+    </div>
+  </section>
   <Formulario />
 </Base>

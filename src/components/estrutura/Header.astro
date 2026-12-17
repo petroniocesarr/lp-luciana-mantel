@@ -1,4 +1,5 @@
 ---
+import { linkBriefing, linkCadastro } from '../../data/contatos';
 const b = import.meta.env.BASE_URL;
 ---
 
@@ -35,8 +36,8 @@ const b = import.meta.env.BASE_URL;
     <a href={`${b}imoveis/`}>
       <span>Imóveis</span>
     </a>
-    <a href={`${b}sobre/`}>
-      <span>Sobre</span>
+    <a href={`${b}#por-tras-do-nome`}>
+      <span>Por trás do nome</span>
     </a>
     <a href={`${b}duvidas/`}>
       <span>Dúvidas</span>
@@ -61,7 +62,7 @@ const b = import.meta.env.BASE_URL;
     <a
       class="header__zap"
       data-so="quer"
-      href="https://wa.me/5511994172307?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Luciana%20Mantel%20e%20quero%20enviar%20um%20briefing."
+      href={linkBriefing}
       target="_blank"
       rel="noopener"
       aria-label="Falar pelo WhatsApp"
@@ -73,7 +74,7 @@ const b = import.meta.env.BASE_URL;
     <a
       class="header__zap"
       data-so="tem"
-      href="https://wa.me/5511976115218?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Luciana%20Mantel%20e%20quero%20apresentar%20minha%20casa."
+      href={linkCadastro}
       target="_blank"
       rel="noopener"
       aria-label="Falar pelo WhatsApp"

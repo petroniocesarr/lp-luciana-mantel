@@ -1,0 +1,117 @@
+[
+  {
+    "id": "apartamentos",
+    "nome": "Apartamentos",
+    "titulo": "Do alto, a cidade vira cenário.",
+    "texto": "Coberturas, lofts e apartamentos clássicos, com pé-direito alto, luz natural e vista.",
+    "imoveis": [
+      {
+        "codigo": "LM 27",
+        "foto": "lm27.webp",
+        "nome": "Apartamento duplex com mezanino e vista para a cidade"
+      },
+      {
+        "codigo": "LM 33",
+        "foto": "lm33.webp",
+        "nome": "Apartamento clássico com lareira e piso de taco"
+      }
+    ]
+  },
+  {
+    "id": "casas-na-cidade",
+    "nome": "Casas na cidade",
+    "titulo": "Arquitetura que já nasce cena.",
+    "texto": "Imóveis modernos e clássicos em bairros residenciais, com jardim, piscina e espaço para a equipe.",
+    "imoveis": [
+      {
+        "codigo": "LM 18",
+        "foto": "lm18.webp",
+        "nome": "Imóvel modernista com jardim em pedra portuguesa"
+      },
+      {
+        "codigo": "LM 14",
+        "foto": "lm14.webp",
+        "nome": "Imóvel de volumes brancos com pátio de pedras"
+      },
+      {
+        "codigo": "LM 12",
+        "foto": "lm12.webp",
+        "nome": "Imóvel com pátio verde e piso de taco"
+      },
+      {
+        "codigo": "LM 16",
+        "foto": "lm16.webp",
+        "nome": "Imóvel suspenso entre árvores com piscina orgânica"
+      }
+    ]
+  },
+  {
+    "id": "casas-de-praia",
+    "nome": "Casas de praia",
+    "titulo": "O mar entra no enquadramento.",
+    "texto": "Imóveis pé na areia e com vista para o mar, para campanhas de verão, editoriais e eventos.",
+    "imoveis": [
+      {
+        "codigo": "LM 30",
+        "foto": "lm30.webp",
+        "nome": "Imóvel à beira-mar com piscina de pedra verde"
+      },
+      {
+        "codigo": "LM 01",
+        "foto": "lm01.webp",
+        "nome": "Imóvel sobre o mar com deck e raia"
+      }
+    ]
+  },
+  {
+    "id": "casas-de-campo",
+    "nome": "Casas de campo",
+    "titulo": "Verde por todos os lados.",
+    "texto": "Imóveis cercados de natureza, com varanda e lareira, para cenas de família, campanhas e editoriais.",
+    "imoveis": [
+      {
+        "codigo": "LM 26",
+        "foto": "lm26.webp",
+        "nome": "Imóvel térreo de madeira entre colinas"
+      },
+      {
+        "codigo": "LM 09",
+        "foto": "lm09.webp",
+        "nome": "Imóvel envidraçado com piscina de borda infinita"
+      },
+      {
+        "codigo": "LM 15",
+        "foto": "lm15.webp",
+        "nome": "Imóvel com varanda ampla e vista para a água"
+      },
+      {
+        "codigo": "LM 06",
+        "foto": "lm06.webp",
+        "nome": "Imóvel de madeira na mata com gramado e piscina"
+      }
+    ]
+  },
+  {
+    "id": "sitios-e-fazendas",
+    "nome": "Sítios e fazendas",
+    "titulo": "Paisagem de sobra para grandes produções.",
+    "texto": "Sedes de fazenda e sítios com grandes áreas abertas, para filmes, novelas, campanhas e eventos.",
+    "imoveis": [
+      {
+        "codigo": "LM 02",
+        "foto": "lm02.webp",
+        "nome": "Fazenda com ciprestes e piscina"
+      },
+      {
+        "codigo": "LM 32",
+        "foto": "lm32.webp",
+        "nome": "Sede cercada de mata com gramado amplo"
+      },
+      {
+        "codigo": "LM 04",
+        "foto": "lm04.webp",
+        "nome": "Casarão colonial com palmeiras e piscina"
+      }
+    ]
+  }
+]

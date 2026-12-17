@@ -1,26 +1,57 @@
 ---
 import Base from '../layouts/Base.astro';
-import PageHero from '../components/imoveis/PageHero.astro';
-import Shortcuts from '../components/imoveis/Shortcuts.astro';
-import Block from '../components/imoveis/Block.astro';
-import BlockCasasNaCidade from '../components/imoveis/BlockCasasNaCidade.astro';
-import BlockCasasDePraia from '../components/imoveis/BlockCasasDePraia.astro';
-import BlockCasasDeCampo from '../components/imoveis/BlockCasasDeCampo.astro';
-import BlockSitiosEFazendas from '../components/imoveis/BlockSitiosEFazendas.astro';
-import Cta from '../components/imoveis/Cta.astro';
+import Categoria from '../components/imoveis/Categoria.astro';
+import categorias from '../data/imoveis.json';
+import { linkBriefing } from '../data/contatos';
+const b = import.meta.env.BASE_URL;
 ---
 
 <Base
-  title="Casas para filmagem, publicidade e eventos | Luciana Mantel"
-  description="Apartamentos, casas na cidade, de praia, de campo, sítios e fazendas para filmagens, shootings e eventos de marca. Não cobramos pela pesquisa."
+  title="Imóveis para filmagens, fotos e eventos | Luciana Mantel"
+  description="Apartamentos, casas na cidade, de praia e de campo, sítios e fazendas para produções e eventos em todo o Brasil."
   path="imoveis/"
 >
-  <PageHero />
-  <Shortcuts />
-  <Block />
-  <BlockCasasNaCidade />
-  <BlockCasasDePraia />
-  <BlockCasasDeCampo />
-  <BlockSitiosEFazendas />
-  <Cta />
+  <section class="page-hero">
+    <div class="page-hero__bg">
+      <img src={`${b}media/img/lm18.webp`} alt="" />
+    </div>
+    <div class="wrap">
+      <p class="eyebrow" data-fade>
+        Imóveis
+      </p>
+      <h1 class="display" data-split>
+        Qual cenário a sua produção pede?
+      </h1>
+      <p class="lead" data-fade>
+        Quase 1.000 imóveis de todos os estilos e padrões, em todo o Brasil. Escolha por tipo e consulte a
+        disponibilidade pelo WhatsApp.
+      </p>
+    </div>
+  </section>
+  <nav class="shortcuts" aria-label="Tipos de imóvel">
+    {categorias.map((c) => (
+      <a href={`#${c.id}`}>{c.nome}</a>
+    ))}
+  </nav>
+  {categorias.map((c) => (
+    <Categoria categoria={c} />
+  ))}
+  <section class="cta" aria-labelledby="fim-t">
+    <div class="cta__bg">
+      <img data-parallax src={`${b}media/img/lm06.webp`} alt="" loading="lazy" />
+    </div>
+    <div class="cta__inner">
+      <h2 class="h2" id="fim-t" data-split>
+        Não encontrou <em>o que procura?</em>
+      </h2>
+      <p class="lead" data-fade>
+        O que está no site é uma seleção. Conte a cena e a nossa curadoria busca no acervo completo, sem custo.
+      </p>
+      <div class="cta__actions" data-fade>
+        <a class="btn btn--destaque" href={linkBriefing} target="_blank" rel="noopener" data-magnetic>
+          Enviar briefing <i class="btn__arrow"></i>
+        </a>
+      </div>
+    </div>
+  </section>
 </Base>

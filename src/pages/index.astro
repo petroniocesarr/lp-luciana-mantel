@@ -2,16 +2,14 @@
 import Base from '../layouts/Base.astro';
 import Gate from '../components/home/Gate.astro';
 import Hero from '../components/home/Hero.astro';
-import Marquee from '../components/home/Marquee.astro';
-import Manifesto from '../components/home/Manifesto.astro';
 import Partners from '../components/comum/Partners.astro';
-import Acervo from '../components/home/Acervo.astro';
-import SecaoPaths from '../components/home/SecaoPaths.astro';
+import Manifesto from '../components/home/Manifesto.astro';
 import SecaoHow from '../components/home/SecaoHow.astro';
-import SecaoAbout from '../components/home/SecaoAbout.astro';
+import ConteACena from '../components/home/ConteACena.astro';
+import Acervo from '../components/home/Acervo.astro';
 import SecaoSet from '../components/home/SecaoSet.astro';
+import PorTrasDoNome from '../components/home/PorTrasDoNome.astro';
 import SecaoPress from '../components/home/SecaoPress.astro';
-import SecaoFaqCasa from '../components/home/SecaoFaqCasa.astro';
 import SecaoFaq from '../components/home/SecaoFaq.astro';
 import CtaApresentar from '../components/home/CtaApresentar.astro';
 import CtaBriefing from '../components/home/CtaBriefing.astro';
@@ -20,8 +18,8 @@ const b = import.meta.env.BASE_URL;
 ---
 
 <Base
-  title="Boutique de Casas Luciana Mantel | Casas para publicidade, filmes e eventos"
-  description="Mais de 1.000 casas de alto padrão para publicidade, filmes, editoriais e eventos, em São Paulo, no Rio de Janeiro e em todo o Brasil. Não cobramos pela pesquisa."
+  title="Boutique de Casas Luciana Mantel | Imóveis para produções e eventos"
+  description="A Boutique de Casas Luciana Mantel encontra imóveis de alto padrão para os mercados publicitário, audiovisual e de eventos, em todo o Brasil."
   jsonLd={seo}
 >
   <link
@@ -35,16 +33,14 @@ const b = import.meta.env.BASE_URL;
   />
   <Gate />
   <Hero />
-  <Marquee />
-  <Manifesto />
   <Partners />
-  <Acervo />
-  <SecaoPaths />
+  <Manifesto />
   <SecaoHow />
-  <SecaoAbout />
+  <ConteACena />
+  <Acervo />
   <SecaoSet />
+  <PorTrasDoNome />
   <SecaoPress />
-  <SecaoFaqCasa />
   <SecaoFaq />
   <CtaApresentar />
   <CtaBriefing />

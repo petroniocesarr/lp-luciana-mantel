@@ -397,7 +397,7 @@ function initPage() {
     bindAcervo(),
     bindPressMore(),
     bindPrints(),
-    bindBriefing(),
+    bindForms(),
     bindVideos(),
     reduceMotion ||
       ((media = gsap.matchMedia()),
@@ -526,21 +526,25 @@ function bindAcervo() {
       !0,
     ));
 }
-function bindBriefing() {
-  let e = $(`[data-briefing]`);
-  e &&
-    on(e, `submit`, (t) => {
-      t.preventDefault();
-      let n = [...new FormData(e)].filter(([, e]) => e.trim()).map(([e, t]) => `${e}: ${t.trim()}`),
-        r = `https://wa.me/5511994172307?text=${encodeURIComponent(
-          [`Olá! Vim pelo site da Luciana Mantel e quero enviar um briefing.`, ``, ...n].join(`
-`),
-        )}`,
-        i = window.open(r, `_blank`);
-      (i ? (i.opener = null) : (window.location.href = r),
-        ($(`[data-briefing-ok]`, e).hidden = !1),
-        ScrollTrigger.refresh());
+// Formulários do Contato: montam a mensagem e abrem o WhatsApp do caminho escolhido
+function bindForms() {
+  $$(`[data-form]`).forEach((form) => {
+    on(form, `submit`, (ev) => {
+      ev.preventDefault();
+      const campos = {};
+      for (const [nome, valor] of new FormData(form)) {
+        if (valor.trim()) campos[nome] = campos[nome] ? `${campos[nome]}, ${valor.trim()}` : valor.trim();
+      }
+      const linhas = Object.entries(campos).map(([nome, valor]) => `${nome}: ${valor}`);
+      const texto = [`Olá! Vim pelo site da Luciana Mantel e ${form.dataset.abertura}`, ``, ...linhas].join(`\n`);
+      const url = `https://wa.me/${form.dataset.whatsapp}?text=${encodeURIComponent(texto)}`;
+      const janela = window.open(url, `_blank`);
+      if (janela) janela.opener = null;
+      else window.location.href = url;
+      $(`[data-form-ok]`, form).hidden = false;
+      ScrollTrigger.refresh();
     });
+  });
 }
 function bindPressMore() {
   let e = $(`[data-press-more]`),
@@ -653,9 +657,20 @@ function openGate() {
     })
   );
 }
+function depoisDaEscolha() {
+  // Seções do outro caminho estavam ocultas: recalcula setas e medidas
+  window.dispatchEvent(new Event(`resize`));
+  const alvo = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (alvo) lenis ? lenis.scrollTo(alvo, { immediate: !0, force: !0 }) : alvo.scrollIntoView();
+}
 async function enterPage(e) {
   $(`[data-gate]`) && !getPerfil()
-    ? (await openGate(), revealPending(), lenis?.resize(), ScrollTrigger.refresh(), playIntro({ instant: !0 }))
+    ? (await openGate(),
+      revealPending(),
+      lenis?.resize(),
+      ScrollTrigger.refresh(),
+      depoisDaEscolha(),
+      playIntro({ instant: !0 }))
     : playIntro(e);
 }
 function bindTrocarPerfil() {

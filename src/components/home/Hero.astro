@@ -1,5 +1,6 @@
 ---
 import logo from '../../assets/logo-uma-linha.svg?raw';
+import { linkBriefing, linkCadastro } from '../../data/contatos';
 const b = import.meta.env.BASE_URL;
 ---
 
@@ -59,23 +60,6 @@ const b = import.meta.env.BASE_URL;
       />
       <img
         data-slide
-        data-video={`${b}media/video/lm22.mp4`}
-        data-id="LM 22"
-        data-style="Brutalista"
-        data-light="Noturno"
-        class
-        src={`${b}media/img/hero22.webp`}
-        srcset={`${b}media/img/hero22-960.webp 960w, ${b}media/img/hero22.webp 1920w`}
-        sizes="100vw"
-        alt="Casa brutalista suspensa à noite com interior iluminado refletido em piscina circular"
-        width="1920"
-        height="1080"
-        loading="lazy"
-        fetchpriority="auto"
-        decoding="async"
-      />
-      <img
-        data-slide
         data-video={`${b}media/video/lm09.mp4`}
         data-id="LM 09"
         data-style="Contemporânea"
@@ -91,72 +75,50 @@ const b = import.meta.env.BASE_URL;
         fetchpriority="auto"
         decoding="async"
       />
-      <img
-        data-slide
-        data-video={`${b}media/video/lm24.mp4`}
-        data-id="LM 24"
-        data-style="Minimalista"
-        data-light="Pôr do sol"
-        class
-        src={`${b}media/img/hero24.webp`}
-        srcset={`${b}media/img/hero24-960.webp 960w, ${b}media/img/hero24.webp 1920w`}
-        sizes="100vw"
-        alt="Pavilhão de concreto e madeira ao pôr do sol refletido em espelho d'água"
-        width="1920"
-        height="1080"
-        loading="lazy"
-        fetchpriority="auto"
-        decoding="async"
-      />
     </div>
     <canvas class="hero__canvas" data-hero-canvas aria-hidden="true"></canvas>
   </div>
   <div class="hero__content" data-hero-content>
-    <div class="hero__text">
+    <p class="hero__marca">
+      <span>Boutique de Casas</span>
+      <span class="logo-linha">
+        <span class="sr-only">Luciana Mantel</span>
+        <Fragment set:html={logo} />
+      </span>
+    </p>
+    <div class="hero__text" data-so="quer">
       <h1 class="display hero__title">
-        <span>Boutique de Casas</span>
-        <span class="logo-linha"><span class="sr-only">Luciana Mantel</span><Fragment set:html={logo} /></span>
+        Procurando <em>o imóvel certo</em> para a sua produção ou evento?
       </h1>
-      <p class="lead" data-so="quer">
-        <span>Casas de alto padrão para publicidade, filmes, editoriais e eventos.</span>
-        <span>Em São Paulo, no Rio de Janeiro e em todo o Brasil.</span>
+      <p class="lead">
+        A Boutique de Casas Luciana Mantel encontra imóveis de alto padrão para os mercados publicitário, audiovisual e
+        de eventos.
       </p>
-      <p class="lead" data-so="tem">
-        <span>Sua casa apresentada a produtoras, agências e marcas.</span>
-        <span>Em São Paulo, no Rio de Janeiro e em todo o Brasil.</span>
+    </div>
+    <div class="hero__text" data-so="tem">
+      <h1 class="display hero__title">
+        Você tem um imóvel e gostaria de <em>rentabilizá-lo?</em>
+      </h1>
+      <p class="lead">
+        A Boutique de Casas Luciana Mantel apresenta o seu imóvel aos mercados publicitário, audiovisual e de eventos.
       </p>
     </div>
     <div class="hero__actions" data-so="quer">
+      <a class="btn btn--destaque" href={linkBriefing} target="_blank" rel="noopener" data-magnetic>
+        Enviar briefing <i class="btn__arrow"></i>
+      </a>
       <a class="btn btn--glass" href={`${b}imoveis/`} data-magnetic>
         Explorar locações <i class="btn__arrow"></i>
       </a>
-      <a
-        class="btn btn--destaque"
-        href="https://wa.me/5511994172307?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Luciana%20Mantel%20e%20quero%20enviar%20um%20briefing."
-        target="_blank"
-        rel="noopener"
-        data-magnetic
-      >
-        Enviar briefing <i class="btn__arrow"></i>
-      </a>
     </div>
     <div class="hero__actions" data-so="tem">
-      <a class="btn btn--glass" href="#como-funciona" data-magnetic>
-        Como funciona <i class="btn__arrow"></i>
-      </a>
-      <a
-        class="btn btn--destaque"
-        href="https://wa.me/5511976115218?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Luciana%20Mantel%20e%20quero%20apresentar%20minha%20casa."
-        target="_blank"
-        rel="noopener"
-        data-magnetic
-      >
-        Quero apresentar minha casa <i class="btn__arrow"></i>
+      <a class="btn btn--destaque" href={linkCadastro} target="_blank" rel="noopener" data-magnetic>
+        Quero cadastrar meu imóvel <i class="btn__arrow"></i>
       </a>
     </div>
     <button type="button" class="hero__perfil" data-trocar-perfil hidden>
-      <span>Você escolheu</span> <b data-so="tem">Tenho uma casa</b>
-      <b data-so="quer">Quero uma casa</b> <u>Trocar</u>
+      <span>Você escolheu</span> <b data-so="tem">Tenho um imóvel</b>
+      <b data-so="quer">Preciso de um imóvel</b> <u>Trocar</u>
     </button>
   </div>
   <button class="sound hero__sound" data-sound-toggle aria-label="Ligar ou desligar a música ambiente">

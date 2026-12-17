@@ -1,67 +1,43 @@
-<section class="section how" id="como-funciona" aria-labelledby="how-t">
+---
+import { linkCadastro, proprietarios } from '../../data/contatos';
+---
+
+<section class="section how" id="como-funciona" aria-labelledby="how-t" data-so="tem">
   <div class="wrap">
-    <h2 class="eyebrow how__label" id="how-t" data-fade>
-      <span data-num></span> Como funciona
-    </h2>
-    <div class="how__grid" data-stagger>
-      <div class="how__card" data-so="quer">
-        <h3 class="h2">
-          Para quem <em>procura uma casa</em>
-        </h3>
-        <ol>
-          <li>
-            <b>01</b>
-            <p>Mande o roteiro, as datas e as referências.</p>
-          </li>
-          <li>
-            <b>02</b>
-            <p>Receba as opções que fazem sentido para o seu projeto.</p>
-          </li>
-          <li>
-            <b>03</b>
-            <p>Visite, aprove e grave. A Luciana Mantel acompanha até o último dia de locação.</p>
-          </li>
-        </ol>
-        <div class="how__cta">
-          <a
-            class="btn btn--solid"
-            href="https://wa.me/5511994172307?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Luciana%20Mantel%20e%20quero%20enviar%20um%20briefing."
-            target="_blank"
-            rel="noopener"
-          >
-            Enviar briefing <i class="btn__arrow"></i>
+    <div class="section__head">
+      <p class="eyebrow" data-fade>
+        <span data-num></span> Para quem tem um imóvel
+      </p>
+      <h2 class="h2" id="how-t" data-split>
+        Como <em>funciona?</em>
+      </h2>
+    </div>
+    <ol class="passos" data-stagger>
+      <li>
+        <b>01</b>
+        <p>
+          Envie fotos do seu imóvel pelo WhatsApp{' '}
+          <a href={linkCadastro} target="_blank" rel="noopener">
+            {proprietarios.visivel}
           </a>
-        </div>
-      </div>
-      <div class="how__card how__card--claro" data-so="tem">
-        <h3 class="h2">
-          Para quem <em>tem uma casa</em>
-        </h3>
-        <ol>
-          <li>
-            <b>01</b>
-            <p>Apresente sua casa para a Luciana Mantel.</p>
-          </li>
-          <li>
-            <b>02</b>
-            <p>Ela conhece cada canto e entende para que produções e eventos a casa serve.</p>
-          </li>
-          <li>
-            <b>03</b>
-            <p>Sua casa chega às produtoras e marcas certas, com contrato e regras combinadas antes.</p>
-          </li>
-        </ol>
-        <div class="how__cta">
-          <a
-            class="btn btn--dark"
-            href="https://wa.me/5511976115218?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Luciana%20Mantel%20e%20quero%20apresentar%20minha%20casa."
-            target="_blank"
-            rel="noopener"
-          >
-            Quero apresentar minha casa <i class="btn__arrow"></i>
-          </a>
-        </div>
-      </div>
+          .
+        </p>
+      </li>
+      <li>
+        <b>02</b>
+        <p>A Luciana Mantel conhece cada canto e sabe quais produções e eventos combinam com o seu imóvel.</p>
+      </li>
+      <li>
+        <b>03</b>
+        <p>
+          <em>Tudo isso, sem custo!</em> Cadastrar o seu imóvel não custa nada.
+        </p>
+      </li>
+    </ol>
+    <div class="passos__cta" data-fade>
+      <a class="btn btn--solid" href={linkCadastro} target="_blank" rel="noopener" data-magnetic>
+        Quero cadastrar meu imóvel <i class="btn__arrow"></i>
+      </a>
     </div>
   </div>
 </section>

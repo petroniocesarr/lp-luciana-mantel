@@ -1,21 +1,24 @@
 ---
 import FaqCategorias from '../comum/FaqCategorias.astro';
 const b = import.meta.env.BASE_URL;
+const caminhos = [
+  { so: 'quer', perfil: 'projeto', ancora: 'preciso-de-um-imovel' },
+  { so: 'tem', perfil: 'imovel', ancora: 'tenho-um-imovel' },
+] as const;
 ---
 
-<section class="section faq" aria-labelledby="faq-t" data-so="quer">
+<section class="section faq" aria-labelledby="faq-t">
   <div class="wrap faq__inner">
     <h2 class="h2" id="faq-t" data-split>
-      Ficou alguma dúvida?
+      Ficou <em>alguma dúvida?</em>
     </h2>
-    <p class="lead" data-fade>
-      Escolha uma categoria e encontre a resposta.
-    </p>
-    <FaqCategorias perfil="projeto" />
-    <div data-fade>
-      <a class="btn" href={`${b}duvidas/`} data-magnetic>
-        Ver todas as dúvidas <i class="btn__arrow"></i>
-      </a>
-    </div>
+    {caminhos.map((c) => (
+      <div class="faq__caminho" data-so={c.so}>
+        <FaqCategorias perfil={c.perfil} />
+        <a class="btn" href={`${b}duvidas/#${c.ancora}`} data-magnetic>
+          Ver todas as dúvidas <i class="btn__arrow" />
+        </a>
+      </div>
+    ))}
   </div>
 </section>

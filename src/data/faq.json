@@ -3,281 +3,309 @@
     "id": "imovel",
     "ancora": "tenho-um-imovel",
     "titulo": "Tenho um imóvel",
-    "descricao": "Para proprietários: cadastro, valores, visitas, segurança e o dia da filmagem.",
+    "descricao": "Cadastro, valores, visitas e o dia da filmagem.",
     "categorias": [
       {
-        "id": "imovel-sobre",
-        "titulo": "Sobre a Luciana Mantel",
+        "id": "imovel-cadastro-e-divulgacao",
+        "titulo": "Cadastro e divulgação",
         "perguntas": [
           {
-            "q": "A Luciana Mantel funciona como uma plataforma de locações?",
-            "r": "<p>Não. Somos uma boutique de casas, com curadoria personalizada e atendimento próximo, acompanhando todas as etapas da locação.</p>"
-          },
-          {
-            "q": "Como funciona o processo de seleção de imóveis para uma filmagem?",
-            "r": "<p>A partir do briefing, nossa curadoria apresenta uma seleção de aproximadamente dez imóveis. Consultamos os proprietários sobre valores e disponibilidade e agendamos as visitas. Geralmente, a produtora conhece cinco imóveis até chegar à escolha final. Com a casa aprovada, seguimos para a visita técnica, contrato e pagamento.</p>"
-          },
-          {
-            "q": "Preciso ter exclusividade com a Luciana Mantel?",
-            "r": "<p>Não é uma condição. Se optar por exclusividade, terá seus benefícios.</p>"
-          },
-          {
-            "q": "Preciso passar meu contato diretamente para a produtora?",
-            "r": "<p>Não. Nossa equipe intermedeia toda a comunicação entre o proprietário e a produtora, antes, durante e após a filmagem.</p>"
-          },
-          {
-            "q": "A Luciana Mantel também trabalha com produções internacionais?",
-            "r": "<p>Sim! Atendemos produções nacionais e internacionais que buscam locações no Brasil.</p>"
-          }
-        ]
-      },
-      {
-        "id": "imovel-cadastro",
-        "titulo": "Cadastro do imóvel",
-        "perguntas": [
-          {
-            "q": "Como faço para cadastrar meu imóvel na Mantel?",
-            "r": "<p>Entre em contato com nossa equipe pelo WhatsApp <a href=\"https://wa.me/5511976115218\" target=\"_blank\" rel=\"noopener\">(11) 97611-5218</a>. Envie fotos do imóvel para avaliação da nossa curadoria.</p>"
+            "q": "Como cadastro meu imóvel na Luciana Mantel?",
+            "r": "<p>Fale com a nossa equipe pelo WhatsApp <a href=\"https://wa.me/5511976115218\" target=\"_blank\" rel=\"noopener\">(11) 97611-5218</a> e envie fotos do imóvel. A nossa curadoria avalia e retorna com os próximos passos.</p>"
           },
           {
             "q": "Existe algum custo para cadastrar meu imóvel?",
-            "r": "<p>Não! Caso sejam necessárias fotos profissionais, temos excelentes fotógrafos parceiros com valores especiais. Boas fotos valorizam seu imóvel e fazem toda a diferença na escolha dos nossos clientes.</p>"
+            "r": "<p>Não. O cadastro não tem custo. Se forem necessárias fotos profissionais, indicamos fotógrafos parceiros com valores especiais. Boas fotos valorizam o imóvel e fazem diferença na escolha dos clientes.</p>"
           },
           {
             "q": "Que tipo de imóvel a Luciana Mantel busca?",
-            "r": "<p>Buscamos imóveis por todo o Brasil, dos mais variados estilos e padrões, desde casas e apartamentos urbanos até casas de campo, casas de praia, sítios, fazendas e locações inusitadas.</p>"
-          },
-          {
-            "q": "Meu imóvel precisa estar mobiliado para ser cadastrado?",
-            "r": "<p>Para filmagens, buscamos imóveis mobiliados, com decoração e personalidade. Já para eventos, também buscamos casas novas e vazias, que permitem criar experiências personalizadas para cada projeto.</p>"
-          },
-          {
-            "q": "Sou inquilino. Posso cadastrar o imóvel na Luciana Mantel?",
-            "r": "<p>Sim, desde que tenha autorização do proprietário.</p>"
-          },
-          {
-            "q": "Moro em condomínio. Posso cadastrar meu imóvel para filmagens?",
-            "r": "<p>Sim, desde que o condomínio permita esse tipo de atividade e suas regras sejam respeitadas pela produção.</p>"
-          },
-          {
-            "q": "Fiz uma reforma ou mudei a decoração do meu imóvel. Preciso avisar a Luciana Mantel?",
-            "r": "<p>Sim! É fundamental mantermos as fotos atualizadas para apresentar seu imóvel ao cliente exatamente como ele está.</p>"
+            "r": "<p>Imóveis em todo o Brasil, de estilos e padrões variados: apartamentos, casas na cidade, casas de praia, casas de campo, sítios, fazendas e locações inusitadas.</p>"
           },
           {
             "q": "Meu imóvel será divulgado publicamente?",
-            "r": "<p>Para atrair potenciais clientes, precisamos apresentar seu imóvel. Porém, jamais divulgamos publicamente endereços e dados pessoais.</p>"
+            "r": "<p>Apresentamos o imóvel aos clientes para gerar oportunidades de locação, mas nunca divulgamos o endereço nem os seus dados pessoais.</p>"
           },
           {
-            "q": "Quantas vezes meu imóvel pode ser alugado?",
-            "r": "<p>Não existe uma frequência definida. Tudo depende da demanda do mercado e do perfil de imóvel que nossos clientes procuram.</p>"
+            "q": "Preciso ter exclusividade com a Luciana Mantel?",
+            "r": "<p>Não. A Luciana Mantel não trabalha com exclusividade.</p>"
           },
           {
-            "q": "Posso disponibilizar meu imóvel apenas para filmagens e não para eventos?",
-            "r": "<p>Sim! Você pode escolher para quais modalidades de locação deseja disponibilizar seu imóvel.</p>"
+            "q": "Posso pausar ou tirar meu imóvel do acervo?",
+            "r": "<p>Sim. Basta avisar a nossa equipe e o imóvel sai do acervo ou fica suspenso, por exemplo durante uma viagem, uma reforma ou uma mudança. Quando quiser voltar, é só falar com a gente.</p>"
+          },
+          {
+            "q": "Com que frequência meu imóvel será alugado?",
+            "r": "<p>Não existe uma frequência definida. Depende da demanda do mercado e do perfil de imóvel que os clientes procuram.</p>"
           }
         ]
       },
       {
-        "id": "imovel-valores",
-        "titulo": "Valores e pagamento",
+        "id": "imovel-valores-e-remuneracao",
+        "titulo": "Valores e remuneração",
         "perguntas": [
           {
             "q": "Quanto posso ganhar alugando meu imóvel?",
-            "r": "<p>Cada projeto tem um valor diferente, dependendo do cliente, da produtora e do tamanho da equipe. Nossas locações partem de R$ 5.000 por uma diária de 12 horas.</p>"
+            "r": "<p>Cada projeto tem um valor, que varia conforme o cliente, a produtora, o tamanho da equipe e o tempo de uso. Você conhece o valor antes de aceitar a proposta.</p>"
           },
           {
             "q": "Como a Luciana Mantel é remunerada?",
-            "r": "<p>Adicionamos uma comissão de 40% a 45%, em média, sobre o valor da locação. O proprietário recebe o valor total líquido e nos repassa a comissão acordada, sem descontos de impostos.</p>"
+            "r": "<p>Por uma comissão sobre o valor da locação, combinada com você no cadastro. Você recebe o valor total da locação e repassa a comissão combinada.</p>"
           },
           {
-            "q": "Como funciona o pagamento da locação?",
-            "r": "<p>O pagamento é sempre antecipado, conforme o prazo estabelecido em contrato.</p>"
-          },
-          {
-            "q": "Preciso emitir nota fiscal ou declarar o valor recebido pela locação?",
-            "r": "<p>Depende se você recebe como pessoa física ou jurídica. Orientamos que consulte seu contador para esclarecer suas obrigações fiscais.</p>"
-          },
-          {
-            "q": "Minha casa pode aparecer em campanhas publicitárias, filmes e séries sem que eu receba um valor adicional pela veiculação?",
-            "r": "<p>Sim, desde que a utilização das imagens esteja dentro das condições acordadas em contrato.</p>"
-          },
-          {
-            "q": "Quem paga o assistente de locação da Luciana Mantel?",
-            "r": "<p>A produtora. A contratação do nosso assistente é indispensável e não representa nenhum custo para o proprietário.</p>"
+            "q": "Com quem negocio o valor e as condições da locação?",
+            "r": "<p>Com a Luciana Mantel. A nossa equipe negocia com a produtora por você, e você só aceita depois de ver o descritivo completo do projeto, com data, duração, equipe, ambientes e valor.</p>"
           }
         ]
       },
       {
-        "id": "imovel-visitas",
-        "titulo": "Visitas e preparação",
+        "id": "imovel-visitas-e-preparacao-do-imovel",
+        "titulo": "Visitas e preparação do imóvel",
         "perguntas": [
           {
             "q": "Como funcionam as visitas ao meu imóvel?",
-            "r": "<p>Todas as visitas são agendadas pela nossa equipe, de acordo com a sua disponibilidade. São visitas rápidas, reconfirmadas com o proprietário e a produtora um dia antes.</p>"
+            "r": "<p>A nossa equipe agenda cada visita de acordo com a sua disponibilidade. São visitas rápidas, reconfirmadas com você e com a produtora um dia antes.</p>"
           },
           {
-            "q": "O que é uma visita técnica?",
-            "r": "<p>Após a aprovação do imóvel, realizamos uma visita mais detalhada, com os departamentos envolvidos na produção e nosso assistente de locação, para avaliar os ambientes, as intervenções cenográficas, a iluminação, os acessos e toda a logística da filmagem.</p>"
+            "q": "O que é a visita técnica?",
+            "r": "<p>Depois que o imóvel é aprovado, fazemos uma visita mais detalhada com as equipes da produção e o nosso assistente de locação. Nela são avaliados os ambientes, as intervenções de cenário, a iluminação, os acessos e a logística da filmagem.</p>"
           },
           {
-            "q": "Preciso preparar minha casa para receber uma visita?",
-            "r": "<p>Basta que os ambientes estejam organizados e disponíveis para visitação. Não é necessário nenhum preparo especial.</p>"
+            "q": "Preciso preparar meu imóvel para uma visita?",
+            "r": "<p>Não. Basta que os ambientes estejam organizados e liberados para a visita.</p>"
           },
           {
             "q": "Preciso retirar meus objetos pessoais antes da filmagem?",
-            "r": "<p>Recomendamos guardar objetos frágeis, documentos, joias e pertences de valor financeiro ou sentimental em um ambiente reservado. Em 10 anos de atuação, nunca registramos um caso de roubo em nossas locações.</p>"
-          },
-          {
-            "q": "Nunca aluguei minha casa para filmagens. Receberei alguma orientação?",
-            "r": "<p>Sim! Nosso departamento de cadastro irá explicar como funciona uma filmagem, qual é o nosso papel e orientar você sobre todas as etapas da locação.</p>"
+            "r": "<p>Recomendamos guardar objetos frágeis, documentos, joias e itens de valor financeiro ou sentimental em um ambiente reservado.</p>"
           }
         ]
       },
       {
-        "id": "imovel-filmagem",
-        "titulo": "Dia da filmagem",
+        "id": "imovel-como-funciona-uma-filmagem",
+        "titulo": "Como funciona uma filmagem",
         "perguntas": [
           {
-            "q": "Quantas pessoas estarão na minha casa durante a filmagem?",
-            "r": "<p>Cada projeto tem um número diferente de profissionais. Antes de aceitar a proposta, você receberá um descritivo completo com informações sobre a produtora, o projeto, a data, a duração, o tamanho da equipe, o valor e os ambientes solicitados.</p>"
+            "q": "Preciso sair do imóvel durante a filmagem?",
+            "r": "<p>Não necessariamente. Normalmente um quarto fica reservado para os moradores. Mas é um dia diferente, com muita circulação de pessoas e sem a rotina do dia a dia, por isso passar o dia fora costuma ser mais confortável. A decisão é sua.</p>"
+          },
+          {
+            "q": "Meus animais de estimação podem ficar no imóvel durante a filmagem?",
+            "r": "<p>Sim, desde que fiquem em um ambiente reservado e seguro, sem interferir na filmagem. Dependendo do animal, passar o dia fora pode ser mais tranquilo para ele.</p>"
+          },
+          {
+            "q": "Meus funcionários podem trabalhar durante a filmagem?",
+            "r": "<p>Podem ficar no imóvel, mas a rotina de limpeza, organização e preparo de refeições é interrompida nesse dia. Os moradores e funcionários podem fazer as refeições com a equipe de filmagem.</p>"
+          },
+          {
+            "q": "Quantas pessoas estarão no meu imóvel durante a filmagem?",
+            "r": "<p>Depende do projeto. Antes de aceitar a proposta, você recebe um descritivo com a produtora, o projeto, a data, a duração, o tamanho da equipe, o valor e os ambientes solicitados.</p>"
           },
           {
             "q": "Quanto tempo dura uma diária de filmagem?",
-            "r": "<p>Geralmente, 12 horas, incluindo montagem, filmagem e desmontagem. A duração pode variar de acordo com o projeto, sendo sempre combinada com antecedência.</p>"
-          },
-          {
-            "q": "As filmagens podem acontecer à noite, aos finais de semana ou feriados?",
-            "r": "<p>Sim, desde que haja disponibilidade do proprietário e sejam respeitadas as restrições do imóvel, as normas do PSIU, quando aplicáveis, e as regras de boa vizinhança.</p>"
-          },
-          {
-            "q": "Preciso sair de casa durante a filmagem?",
-            "r": "<p>Não necessariamente. Costumamos reservar um quarto para uso exclusivo dos moradores. Porém, é um dia atípico, com grande circulação de pessoas e sem a possibilidade de manter a rotina da casa. Por isso, passar o dia fora costuma ser mais confortável, mas a decisão é sua.</p>"
-          },
-          {
-            "q": "Meu cachorro ou outros animais de estimação podem ficar em casa durante a filmagem?",
-            "r": "<p>Sim, desde que permaneçam em um ambiente reservado e seguro, sem interferir na filmagem. Dependendo do comportamento do animal, passar o dia fora pode ser mais confortável para ele.</p>"
-          },
-          {
-            "q": "Meus funcionários podem trabalhar normalmente durante a filmagem?",
-            "r": "<p>Podem permanecer na casa, porém a rotina de limpeza, organização e preparo de refeições deverá ser interrompida. Nesse dia, todos da casa poderão fazer suas refeições junto com a equipe de filmagem.</p>"
+            "r": "<p>Em geral, 12 horas, incluindo montagem, filmagem e desmontagem. A duração pode variar conforme o projeto e é sempre combinada antes.</p>"
           },
           {
             "q": "A equipe pode chegar antes do horário contratado?",
-            "r": "<p>Apenas a equipe de catering (alimentação) poderá chegar 30 minutos antes para preparar o café da manhã, mediante autorização prévia.</p>"
+            "r": "<p>Somente a equipe de alimentação (catering), que pode chegar 30 minutos antes para preparar o café da manhã, com a sua autorização prévia.</p>"
           },
           {
-            "q": "O que acontece se a filmagem ultrapassar o horário contratado?",
-            "r": "<p>Será cobrada hora extra, de acordo com o valor previamente combinado e estabelecido em contrato.</p>"
+            "q": "E se a filmagem passar do horário contratado?",
+            "r": "<p>É cobrada hora extra, no valor definido em contrato.</p>"
           },
           {
-            "q": "Preciso estar presente no início e no término da filmagem?",
-            "r": "<p>Não necessariamente. Nosso assistente de locação acompanhará a entrada e a saída da equipe. Porém, é fundamental que você faça uma vistoria no dia seguinte, respeitando o prazo contratual de 24 horas após o término da filmagem para comunicar eventuais danos ou avarias.</p>"
+            "q": "A produtora pode usar todos os ambientes do meu imóvel?",
+            "r": "<p>Em geral, sim, com um quarto fechado para os moradores. Além dos ambientes de cena, a produção precisa de espaços de apoio para camarim, maquiagem, figurino, alimentação e equipamentos. Qualquer restrição combinada antes é respeitada.</p>"
+          },
+          {
+            "q": "Posso alugar só uma parte do meu imóvel?",
+            "r": "<p>Sim. Você pode liberar só a área social e a externa e deixar os quartos de fora. Só vale saber: quando uma produção encontra um imóvel parecido com o seu e sem restrições, ela costuma escolher o que permite tudo. Quanto menos limitação, mais trabalhos o seu imóvel recebe.</p>"
+          },
+          {
+            "q": "A equipe pode usar minha cozinha, geladeira e utensílios?",
+            "r": "<p>A cozinha é usada como cenário. A equipe normalmente não usa louças, eletrodomésticos nem utensílios, a não ser com a sua autorização.</p>"
+          },
+          {
+            "q": "Onde a equipe faz as refeições?",
+            "r": "<p>A produção monta a estrutura de alimentação em um espaço combinado com você, geralmente a garagem.</p>"
+          },
+          {
+            "q": "Preciso tirar o carro da garagem?",
+            "r": "<p>Em muitos casos, sim: a garagem costuma ser usada para a alimentação da equipe ou para equipamentos. Isso é combinado antes com você.</p>"
+          },
+          {
+            "q": "A produtora pode usar meus móveis e objetos de decoração?",
+            "r": "<p>Sim. O imóvel é apresentado ao cliente como aparece nas fotos, com móveis, quadros, tapetes e objetos de decoração. Tudo deve ser manuseado com cuidado e devolvido ao lugar no fim da filmagem. Se a produção precisar tirar algum móvel do lugar, isso aparece antes no relatório de arte, que você aprova.</p>"
+          },
+          {
+            "q": "A produtora pode pintar paredes, retirar portas ou fazer alterações no imóvel?",
+            "r": "<p>Somente com a sua aprovação. Para cada projeto, a produtora envia um relatório de arte com todas as intervenções previstas. Você lê e aprova esse relatório, nada é alterado sem a sua autorização, e a produtora devolve o imóvel nas condições originais.</p>"
+          },
+          {
+            "q": "A produtora pode usar a energia, a água e o gás do imóvel?",
+            "r": "<p>O consumo de água, luz e gás já está incluído no valor da locação. Equipes maiores costumam trazer geradores próprios. Se a produção precisar usar a energia do imóvel no lugar do gerador, ou em situações fora do comum, como esvaziar a piscina, um valor adicional é combinado antes e entra no contrato.</p>"
           },
           {
             "q": "Posso acompanhar a filmagem e fotografar os bastidores?",
-            "r": "<p>Sim, desde que não interfira na produção. Fotos e vídeos dos bastidores só poderão ser feitos com autorização da produtora, pois muitas campanhas são confidenciais.</p>"
-          },
-          {
-            "q": "A produtora pode solicitar dias adicionais para montagem e desmontagem?",
-            "r": "<p>Sim. Alguns projetos precisam de dias extras para preparação cenográfica e desmontagem. Essas datas e seus respectivos valores são negociados antecipadamente.</p>"
-          },
-          {
-            "q": "Como funciona a movimentação dos caminhões de produção durante a filmagem?",
-            "r": "<p>Os caminhões transportam equipamentos de iluminação, câmera, cenografia e geradores. O descarregamento acontece no início da diária e leva, em média, de uma hora e meia a duas horas. Ao término da filmagem, todo o material é recolhido e carregado novamente. A produtora é responsável por essa logística e pelas autorizações necessárias junto à CET.</p>"
-          },
-          {
-            "q": "A produtora pode solicitar uma diária adicional de filmagem?",
-            "r": "<p>Sim. Nesse caso, consultaremos sua disponibilidade e negociaremos as condições e valores da nova diária.</p>"
+            "r": "<p>Você pode acompanhar, desde que não interfira na produção. Fotos e vídeos de bastidores só com autorização da produtora, porque muitas campanhas são confidenciais.</p>"
           }
         ]
       },
       {
-        "id": "imovel-ambientes",
-        "titulo": "Uso dos ambientes",
+        "id": "imovel-acompanhamento-seguranca-e-responsabilidades",
+        "titulo": "Acompanhamento, segurança e responsabilidades",
         "perguntas": [
           {
-            "q": "A produtora poderá utilizar todos os ambientes da minha casa?",
-            "r": "<p>Geralmente, utiliza-se a casa toda, deixando apenas um quarto fechado para os moradores. Além dos ambientes de cena, a produção precisa de espaços de apoio para camarim, maquiagem, figurino, alimentação e equipamentos. Caso outras restrições sejam combinadas previamente, deverão ser respeitadas.</p>"
+            "q": "Alguém da Luciana Mantel acompanha a filmagem?",
+            "r": "<p>Sim. Um assistente de locação da nossa equipe fica no imóvel durante toda a diária, acompanhando a produção e garantindo que as condições combinadas sejam respeitadas.</p>"
           },
           {
-            "q": "A equipe pode utilizar minha cozinha, geladeira e utensílios domésticos?",
-            "r": "<p>A cozinha serve como cenário. Normalmente, a equipe não faz uso de louças, eletrodomésticos ou utensílios domésticos, salvo com sua autorização.</p>"
+            "q": "O que faz o assistente de locação?",
+            "r": "<p>Depois que o imóvel é aprovado, ele cuida de toda a parte operacional: acompanha a visita técnica, solicita o relatório de arte, faz as vistorias, confere se as condições combinadas estão sendo cumpridas e faz a ponte entre você e a produtora até o fim do projeto.</p>"
           },
           {
-            "q": "Onde a equipe faz suas refeições durante a filmagem?",
-            "r": "<p>A produção monta uma estrutura de alimentação (catering) em um espaço previamente combinado com o proprietário. Geralmente, o espaço escolhido é a garagem.</p>"
+            "q": "Quem paga o assistente de locação?",
+            "r": "<p>A produtora. O assistente é obrigatório em todas as locações e não tem nenhum custo para você.</p>"
           },
           {
-            "q": "A produtora pode utilizar meus móveis e objetos de decoração?",
-            "r": "<p>Sim! Seu imóvel é apresentado ao cliente exatamente como está nas fotos, incluindo móveis, quadros, tapetes e objetos de decoração. Tudo deverá ser manuseado com cuidado e devolvido ao seu lugar de origem ao final da filmagem.</p>"
+            "q": "Como meu imóvel é protegido durante a filmagem?",
+            "r": "<p>A produtora é responsável por proteger pisos, paredes, móveis e demais superfícies durante a movimentação da equipe e dos equipamentos.</p>"
           },
           {
-            "q": "A produtora pode pintar paredes, retirar portas ou fazer alterações no meu imóvel?",
-            "r": "<p>Sim. Para cada projeto, a produtora nos envia um relatório de arte, detalhando todas as intervenções que pretende realizar no imóvel. É indispensável que o proprietário leia e aprove esse relatório. Nenhuma alteração poderá ser feita sem sua autorização, e a produtora deverá devolver o imóvel às condições originais.</p>"
+            "q": "Quem responde por danos, avarias e horas extras?",
+            "r": "<p>A produtora. O papel da Luciana Mantel é intermediar todo o processo, da captação do imóvel ao fim de cada projeto, e acompanhar a resolução dessas pendências com a produtora.</p>"
           },
           {
-            "q": "A produtora pode utilizar a energia elétrica e a água da minha casa?",
-            "r": "<p>Equipes maiores costumam trazer geradores próprios. Quando há restrições ou necessidade de utilizar a infraestrutura do imóvel, um valor adicional poderá ser combinado entre o proprietário e a produtora.</p>"
+            "q": "Meu imóvel tem seguro durante a filmagem?",
+            "r": "<p>A Luciana Mantel não oferece seguro. Danos, avarias e horas extras são de responsabilidade da produtora, conforme o contrato, e a nossa vistoria registra o estado do imóvel antes e depois da filmagem.</p>"
+          },
+          {
+            "q": "É feita uma vistoria antes e depois da filmagem?",
+            "r": "<p>Sim. O assistente de locação faz uma vistoria antes da entrada da equipe e outra depois da saída, registrando eventuais danos ou pendências.</p>"
+          },
+          {
+            "q": "E se eu encontrar algum dano depois que a equipe sair?",
+            "r": "<p>Você tem até 24 horas após o fim da filmagem para comunicar danos ou avarias à nossa equipe. Dentro desse prazo, o imóvel está coberto pelas condições do contrato.</p>"
+          },
+          {
+            "q": "Preciso estar presente na entrada e na saída da equipe?",
+            "r": "<p>Não necessariamente. O assistente de locação acompanha a entrada e a saída. Mas é importante que você confira o imóvel no dia seguinte, dentro do prazo de 24 horas, para comunicar qualquer dano.</p>"
+          },
+          {
+            "q": "Em quanto tempo são resolvidas avarias e horas extras?",
+            "r": "<p>O contrato prevê até 7 dias corridos após o fim da filmagem para o pagamento das horas extras e a reparação de avarias. A nossa equipe acompanha essa resolução com a produtora.</p>"
+          },
+          {
+            "q": "Quem cuida da limpeza e da organização depois da filmagem?",
+            "r": "<p>A produtora, que devolve o imóvel limpo e organizado, nas mesmas condições em que o recebeu.</p>"
+          },
+          {
+            "q": "Quem responde por acidentes com a equipe durante a filmagem?",
+            "r": "<p>A produtora é responsável pela segurança da equipe, dos fornecedores e dos equipamentos durante toda a filmagem, conforme as responsabilidades legais de cada parte.</p>"
           }
         ]
       },
       {
-        "id": "imovel-seguranca",
-        "titulo": "Segurança e danos",
-        "perguntas": [
-          {
-            "q": "Haverá alguém da Luciana Mantel acompanhando a filmagem?",
-            "r": "<p>Sim! Um assistente de locação da nossa equipe estará presente durante toda a diária, acompanhando a produção e garantindo que as condições acordadas sejam respeitadas.</p>"
-          },
-          {
-            "q": "Qual é a função do assistente de locação da Luciana Mantel?",
-            "r": "<p>Após a aprovação do imóvel, nosso assistente assume toda a parte operacional, acompanha a visita técnica, solicita o relatório de arte, realiza as vistorias, verifica o cumprimento das condições acordadas e intermedeia todo o processo entre o proprietário e a produtora, até a finalização do projeto.</p>"
-          },
-          {
-            "q": "Como meu imóvel será protegido durante a filmagem?",
-            "r": "<p>A produtora é responsável pela proteção de pisos, paredes, móveis e demais superfícies que possam sofrer danos durante a movimentação da equipe e dos equipamentos.</p>"
-          },
-          {
-            "q": "É realizada uma vistoria antes e depois da filmagem?",
-            "r": "<p>Sim! Nosso assistente de locação realiza uma vistoria antes da entrada da equipe e outra após a saída, registrando eventuais danos, avarias ou pendências.</p>"
-          },
-          {
-            "q": "E se eu identificar algum dano após a saída da equipe?",
-            "r": "<p>Você tem até 24 horas após o término da filmagem para identificar e comunicar eventuais danos ou avarias à nossa equipe. Dentro desse prazo, o imóvel está respaldado pelas condições contratuais.</p>"
-          },
-          {
-            "q": "A Luciana Mantel é responsável por danos, avarias e horas extras?",
-            "r": "<p>Não. Essas responsabilidades são da produtora. Nosso papel é intermediar todo o processo entre as partes, desde a captação do imóvel e a geração de oportunidades de locação até o acompanhamento e a finalização de cada projeto.</p>"
-          },
-          {
-            "q": "Em quanto tempo serão resolvidas eventuais avarias ou horas extras?",
-            "r": "<p>Conforme estabelecido em contrato, o prazo para pagamento das horas extras e reparação de eventuais avarias é de até 7 dias corridos após o término da filmagem. Nossa equipe acompanha e intermedeia a resolução dessas pendências junto à produtora.</p>"
-          },
-          {
-            "q": "Quem é responsável pela limpeza e organização da casa após a filmagem?",
-            "r": "<p>A produtora é responsável por devolver o imóvel limpo e organizado, nas mesmas condições em que o recebeu.</p>"
-          },
-          {
-            "q": "Quem é responsável caso algum profissional sofra um acidente durante a filmagem?",
-            "r": "<p>A produtora é responsável pela segurança de sua equipe, fornecedores e equipamentos durante toda a filmagem, respeitando as responsabilidades legais de cada parte.</p>"
-          }
-        ]
-      },
-      {
-        "id": "imovel-contrato",
-        "titulo": "Contrato e autorizações",
+        "id": "imovel-contratos-pagamentos-e-cancelamentos",
+        "titulo": "Contratos, pagamentos e cancelamentos",
         "perguntas": [
           {
             "q": "Existe um contrato para cada locação?",
-            "r": "<p>Sim. Todas as locações são formalizadas por contrato, com valores, horários, responsabilidades e todas as condições acordadas entre a produtora e o proprietário.</p>"
+            "r": "<p>Sim. Toda locação tem contrato entre a produtora e o proprietário, com valores, horários, responsabilidades e todas as condições combinadas.</p>"
           },
           {
-            "q": "O que acontece se a produtora cancelar ou remarcar a filmagem?",
-            "r": "<p>As condições de cancelamento e remarcação são definidas em contrato, incluindo prazos e eventuais multas.</p>"
+            "q": "Como funciona o pagamento?",
+            "r": "<p>O pagamento é sempre antecipado, até um dia antes da entrada no imóvel, e sempre com contrato.</p>"
           },
           {
-            "q": "Preciso de autorização da Prefeitura para realizar uma filmagem dentro da minha casa?",
-            "r": "<p>Em São Paulo, cabe à produtora providenciar as autorizações e notificações necessárias junto à São Paulo Film Commission, departamento da Spcine responsável por regulamentar e centralizar os pedidos de filmagem na cidade. A notificação é obrigatória, mesmo quando a filmagem acontece inteiramente dentro da propriedade.</p>"
+            "q": "E se a produtora cancelar ou remarcar a filmagem?",
+            "r": "<p>As condições de cancelamento e remarcação, com prazos e eventuais multas, estão definidas em contrato.</p>"
+          },
+          {
+            "q": "Preciso emitir nota fiscal ou declarar o valor recebido?",
+            "r": "<p>Depende de você receber como pessoa física ou jurídica. Recomendamos consultar o seu contador.</p>"
+          },
+          {
+            "q": "Recebo um valor a mais quando a campanha, o filme ou a série é veiculado?",
+            "r": "<p>Não. O valor da locação já inclui o uso das imagens, dentro das condições do contrato.</p>"
+          }
+        ]
+      },
+      {
+        "id": "imovel-selecao-e-outros-pedidos-da-producao",
+        "titulo": "Seleção e outros pedidos da produção",
+        "perguntas": [
+          {
+            "q": "Como a produtora escolhe o imóvel?",
+            "r": "<p>A partir do briefing, a nossa curadoria apresenta cerca de dez imóveis. Consultamos os proprietários sobre valores e disponibilidade e agendamos as visitas. Em geral, a produtora visita cinco imóveis antes de escolher. Com o imóvel aprovado, seguimos para a visita técnica, o contrato e o pagamento.</p>"
+          },
+          {
+            "q": "A produtora pode pedir dias a mais para montagem e desmontagem?",
+            "r": "<p>Sim. Alguns projetos precisam de dias extras para preparar o cenário e desmontar. Essas datas e os valores são combinados antes.</p>"
+          },
+          {
+            "q": "A produtora pode pedir uma diária adicional de filmagem?",
+            "r": "<p>Sim. Consultamos a sua disponibilidade e negociamos as condições e o valor da nova diária.</p>"
+          },
+          {
+            "q": "As filmagens podem ser à noite, nos fins de semana ou em feriados?",
+            "r": "<p>Sim, de acordo com a sua disponibilidade, as restrições do imóvel, as regras do Psiu (quando se aplicam) e a boa vizinhança.</p>"
+          },
+          {
+            "q": "E os vizinhos? Preciso avisar alguém?",
+            "r": "<p>Não precisa. A produção é orientada a evitar barulho na chegada, que costuma ser bem cedo, e na saída depois das 20h, e a respeitar as regras de silêncio da cidade. Em condomínio, a filmagem precisa da autorização do síndico, e a produção se informa sobre horários, vagas e uso das áreas comuns.</p>"
+          },
+          {
+            "q": "Como funciona a movimentação dos caminhões da produção?",
+            "r": "<p>Os caminhões trazem iluminação, câmeras, cenografia e geradores. A descarga acontece no início da diária e leva, em média, de uma hora e meia a duas horas. No fim da filmagem, tudo é recolhido e carregado de novo. A produtora cuida dessa logística e das autorizações com a CET.</p>"
+          },
+          {
+            "q": "Preciso de autorização da prefeitura para uma filmagem dentro do meu imóvel?",
+            "r": "<p>Em São Paulo, a produtora providencia a notificação na São Paulo Film Commission, área da Spcine que centraliza os pedidos de filmagem na cidade. A notificação é obrigatória mesmo quando a filmagem acontece toda dentro do imóvel.</p>"
+          },
+          {
+            "q": "Preciso passar meu contato para a produtora?",
+            "r": "<p>Não. A nossa equipe faz toda a comunicação entre você e a produtora, antes, durante e depois da filmagem.</p>"
+          },
+          {
+            "q": "E se uma produtora me procurar direto, sem passar pela Luciana Mantel?",
+            "r": "<p>Basta informar que a locação do imóvel é feita através da Luciana Mantel. A produtora entra em contato com a gente e seguimos todo o processo.</p>"
+          }
+        ]
+      },
+      {
+        "id": "imovel-informacoes-complementares",
+        "titulo": "Informações complementares",
+        "perguntas": [
+          {
+            "q": "Meu imóvel precisa estar mobiliado?",
+            "r": "<p>Para filmagens, buscamos imóveis mobiliados, com decoração e personalidade. Para eventos, também buscamos imóveis novos e vazios, que permitem criar experiências sob medida.</p>"
+          },
+          {
+            "q": "Posso escolher o tipo de locação que recebo?",
+            "r": "<p>Sim. Você escolhe se o imóvel fica disponível só para fotos, para fotos e filmagens ou só para eventos. Fotos têm uma equipe menor e pagam menos; filmagens publicitárias têm uma equipe maior e pagam mais. E vale a mesma lógica: quanto menos limitação, mais trabalhos o seu imóvel recebe.</p>"
+          },
+          {
+            "q": "Fiz uma reforma ou mudei a decoração. Preciso avisar?",
+            "r": "<p>Sim. Precisamos manter as fotos atualizadas para apresentar o imóvel como ele está.</p>"
+          },
+          {
+            "q": "Moro em condomínio. Posso cadastrar meu imóvel?",
+            "r": "<p>Sim, desde que o condomínio permita esse tipo de atividade e que a produção respeite as regras dele.</p>"
+          },
+          {
+            "q": "Sou inquilino. Posso cadastrar o imóvel?",
+            "r": "<p>Sim, com autorização do proprietário.</p>"
+          },
+          {
+            "q": "Nunca aluguei meu imóvel para filmagens. Vou receber orientação?",
+            "r": "<p>Sim. A nossa equipe de cadastro explica como funciona uma filmagem, qual é o nosso papel e cada etapa da locação.</p>"
+          },
+          {
+            "q": "A Luciana Mantel é uma plataforma de locações?",
+            "r": "<p>Não. Somos a Boutique de Casas Luciana Mantel, com curadoria personalizada e atendimento próximo em todas as etapas da locação.</p>"
+          },
+          {
+            "q": "A Luciana Mantel trabalha com produções internacionais?",
+            "r": "<p>Sim. Atendemos produções nacionais e internacionais que buscam locações no Brasil.</p>"
           }
         ]
       }
@@ -285,249 +313,283 @@
   },
   {
     "id": "projeto",
-    "ancora": "tenho-um-projeto",
-    "titulo": "Tenho um projeto",
-    "descricao": "Para produtoras, agências e marcas: briefing, visitas, valores e contrato.",
+    "ancora": "preciso-de-um-imovel",
+    "titulo": "Preciso de um imóvel",
+    "descricao": "Briefing, acervo, valores, contrato e eventos.",
     "categorias": [
       {
-        "id": "projeto-sobre",
+        "id": "projeto-como-trabalhamos",
         "titulo": "Como trabalhamos",
         "perguntas": [
           {
-            "q": "Como trabalhamos?",
-            "r": "<ul><li>Envie o briefing para <a href=\"https://wa.me/5511994172307\" target=\"_blank\" rel=\"noopener\">11 99417.2307</a>.</li><li>Retornamos com opções certeiras.</li><li>Selecione os imóveis para a consulta.</li><li>Agendamos a visita.</li></ul><p>Tudo isso, sem custo!</p>"
+            "q": "Como funciona?",
+            "r": "<p>Envie o briefing pelo WhatsApp <a href=\"https://wa.me/5511994172307\" target=\"_blank\" rel=\"noopener\">(11) 99417-2307</a>. Retornamos com as opções do acervo, você escolhe os imóveis que quer consultar e nós agendamos as visitas. A pesquisa no acervo não tem custo.</p>"
           },
           {
-            "q": "A Mantel trabalha com quais tipos de projetos?",
-            "r": "<p>Atendemos todos os tipos de projetos, desde um encontro entre amigos até grandes campanhas publicitárias, produções audiovisuais, lançamentos de marcas, eventos sociais, corporativos, entre inúmeras outras possibilidades.</p><p>Traga seu projeto, por mais inovador que seja. A locação fica por nossa conta.</p>"
+            "q": "Que informações enviar no briefing?",
+            "r": "<p>Projeto e produtora; produtor de locação responsável; data e duração; tamanho da equipe; verba para a locação; ambientes de cena e espaços de apoio (camarim, maquiagem, catering); regiões possíveis (por exemplo, se pode ser na Granja Viana ou em Alphaville).</p>"
           },
           {
-            "q": "A Mantel atende diretamente agências e marcas?",
-            "r": "<p>Atendemos diretamente produtoras, agências e marcas, oferecendo uma curadoria alinhada às particularidades de cada projeto.</p>"
+            "q": "O que já vale saber antes de enviar o briefing?",
+            "r": "<p>Um quarto do imóvel fica fechado para os moradores. O assistente de locação é obrigatório. As autorizações da Spcine e a reserva de vagas ficam com a produção. Toda locação tem contrato e recibo.</p>"
           },
           {
-            "q": "A Mantel trabalha apenas com imóveis de alto padrão?",
-            "r": "<p>A diversidade é um dos diferenciais do nosso acervo. Reunimos imóveis de todos os tipos, padrões e estilos arquitetônicos, atendendo às mais diferentes propostas de projetos.</p>"
+            "q": "Em quanto tempo recebo as opções?",
+            "r": "<p>O retorno é rápido: assim que recebemos o briefing, a nossa curadoria envia uma seleção de imóveis alinhados ao seu projeto.</p>"
           },
           {
-            "q": "Quais regiões a Mantel atende?",
-            "r": "<p>Nossa atuação é nacional. Contamos com imóveis em todas as regiões do Brasil.</p>"
+            "q": "Quantas opções recebo?",
+            "r": "<p>Em média, dez opções selecionadas pela nossa curadoria, enviadas por link. Se for preciso, fazemos novas pesquisas no acervo, sem custo.</p>"
           },
           {
-            "q": "O atendimento da Mantel é personalizado?",
-            "r": "<p>Sim. Cada projeto é conduzido individualmente por nossa equipe, que interpreta o briefing e direciona a pesquisa considerando estética, orçamento, logística e viabilidade da locação.</p>"
-          },
-          {
-            "q": "A Mantel possui imóveis exclusivos, que não estão disponíveis em outras empresas de locação?",
-            "r": "<p>Nosso trabalho constante de captação nos permite apresentar imóveis diferenciados, muitos deles inéditos no mercado de locações, ampliando as possibilidades criativas de cada projeto.</p>"
-          },
-          {
-            "q": "Posso conhecer o acervo da Mantel mesmo sem ter um projeto em andamento?",
-            "r": "<p>Claro! Conhecer nosso acervo é também uma fonte de inspiração para futuros projetos. Nossa equipe está à disposição para apresentar diferentes estilos arquitetônicos e possibilidades de locação.</p>"
-          }
-        ]
-      },
-      {
-        "id": "projeto-briefing",
-        "titulo": "Briefing e pesquisa",
-        "perguntas": [
-          {
-            "q": "Quais informações preciso enviar no briefing?",
-            "r": "<ul><li>Job</li><li>Produtora</li><li>PL (Produtor de Locação)</li><li>Data</li><li>Duração</li><li>Equipe</li><li>Valor</li><li>Local de cena + base (camarim, maquiagem, catering...)</li><li>Pode ser Granja ou Alphaville?</li></ul><p>Observações:</p><ul><li>A casa deixará um quarto fechado.</li><li>Assistente de locação: R$ 1.000 (indispensável).</li><li>Spcine + autorização de vaga.</li><li>Contrato e recibo.</li></ul>"
-          },
-          {
-            "q": "Em quanto tempo receberei as opções de locação?",
-            "r": "<p>Em até 15 minutos após o recebimento do briefing, você terá em mãos uma seleção criteriosa de imóveis alinhados ao seu projeto.</p>"
-          },
-          {
-            "q": "Quantas opções de imóveis receberei?",
-            "r": "<p>Enviamos, em média, 10 opções selecionadas por nossa curadoria, através de um link do Dropbox. Caso necessário, realizamos novas pesquisas em nosso acervo, sem custo.</p>"
-          },
-          {
-            "q": "A Mantel realiza pesquisas de imóveis fora do seu acervo?",
-            "r": "<p>Realizamos também pesquisas personalizadas para projetos que demandam imóveis fora do nosso acervo. Para esse serviço, os valores são negociados individualmente, de acordo com a complexidade da pesquisa.</p>"
-          },
-          {
-            "q": "Posso solicitar uma pesquisa mesmo sem a data definida?",
-            "r": "<p>Certamente. Nossa curadoria pode iniciar a pesquisa ainda na fase de desenvolvimento do projeto, mesmo sem a definição da data.</p>"
+            "q": "Posso pedir uma pesquisa antes de ter a data definida?",
+            "r": "<p>Sim. A nossa curadoria pode começar a pesquisa ainda na fase de desenvolvimento do projeto.</p>"
           },
           {
             "q": "As fotos dos imóveis estão atualizadas?",
-            "r": "<p>Sim. Mantemos nosso acervo fotográfico atualizado para proporcionar maior assertividade na escolha das locações.</p>"
+            "r": "<p>Sim. Mantemos as fotos do acervo atualizadas para a escolha ser mais certeira.</p>"
           },
           {
-            "q": "A Mantel atende projetos de última hora?",
-            "r": "<p>Sim. A agilidade da nossa equipe e o relacionamento próximo com os proprietários nos permitem atender demandas emergenciais, mediante a disponibilidade dos imóveis.</p>"
-          }
-        ]
-      },
-      {
-        "id": "projeto-visitas",
-        "titulo": "Visitas e aprovação",
-        "perguntas": [
+            "q": "E se as fotos do imóvel não forem suficientes?",
+            "r": "<p>Pedimos ao proprietário fotos ou vídeos de outros ângulos e, se for preciso, agendamos uma visita para a produção conhecer o imóvel.</p>"
+          },
           {
             "q": "Como funciona o agendamento das visitas?",
-            "r": "<p>A partir dos imóveis selecionados, consultamos os proprietários quanto à disponibilidade de datas e valores e organizamos um roteiro de visitas de acordo com a sua agenda.</p>"
+            "r": "<p>Com os imóveis escolhidos, consultamos os proprietários sobre datas e valores e montamos um roteiro de visitas de acordo com a sua agenda.</p>"
           },
           {
-            "q": "A Mantel verifica as restrições dos imóveis antes das visitas?",
-            "r": "<p>Nossa equipe consulta previamente os proprietários sobre as particularidades e restrições de cada imóvel, otimizando o tempo da produção e tornando as visitas mais assertivas.</p>"
+            "q": "Vocês verificam as restrições dos imóveis antes das visitas?",
+            "r": "<p>Sim. Consultamos os proprietários sobre as particularidades e restrições de cada imóvel antes, para poupar o tempo da produção e tornar as visitas mais certeiras.</p>"
           },
           {
-            "q": "O que acontece após a aprovação do imóvel?",
-            "r": "<p>Nossa equipe conduz todas as etapas de alinhamento entre a produção e o proprietário, desde o agendamento da visita técnica e a formalização do contrato até a entrega final do imóvel, com o acompanhamento do nosso assistente de locação.</p>"
+            "q": "É possível reservar um imóvel enquanto o cliente aprova?",
+            "r": "<p>Sim. A nossa equipe faz a reserva com o proprietário enquanto a produção aguarda a aprovação do cliente.</p>"
           },
           {
-            "q": "É possível reservar uma casa enquanto aguardamos a aprovação do cliente?",
-            "r": "<p>Sim. Nossa equipe intermedeia a reserva junto ao proprietário enquanto a produção aguarda a aprovação do cliente.</p>"
-          },
-          {
-            "q": "Podemos negociar diretamente com o proprietário?",
-            "r": "<p>Todas as negociações são conduzidas pela Luciana Mantel, que centraliza a comunicação entre a produção e o proprietário, garantindo clareza nos acordos e segurança para ambas as partes.</p>"
+            "q": "O que acontece depois que o imóvel é aprovado?",
+            "r": "<p>A nossa equipe conduz todo o alinhamento entre a produção e o proprietário, da visita técnica e do contrato até a entrega do imóvel, com o acompanhamento do nosso assistente de locação.</p>"
           }
         ]
       },
       {
-        "id": "projeto-valores",
+        "id": "projeto-acervo-e-atendimento",
+        "titulo": "Acervo e atendimento",
+        "perguntas": [
+          {
+            "q": "Que tipos de imóveis vocês têm?",
+            "r": "<p>Um acervo diverso, com imóveis de vários tipos, padrões e estilos arquitetônicos, para as mais diferentes propostas de projeto.</p>"
+          },
+          {
+            "q": "Em quais regiões vocês atendem?",
+            "r": "<p>Em todo o Brasil. Temos imóveis em todas as regiões do país.</p>"
+          },
+          {
+            "q": "Vocês têm imóveis que não estão em outras empresas de locação?",
+            "r": "<p>Sim. A captação constante nos permite apresentar imóveis diferenciados, muitos deles inéditos no mercado de locações.</p>"
+          },
+          {
+            "q": "Vocês têm imóveis que não aparecem no site?",
+            "r": "<p>Sim. Temos um acervo reservado, com imóveis que não aparecem no site, porque o proprietário prefere não expor o imóvel ou porque ele foge do perfil do acervo aberto. Envie o seu briefing: se algum deles combinar com o seu projeto, apresentamos por link.</p>"
+          },
+          {
+            "q": "Vocês atendem diretamente agências e marcas?",
+            "r": "<p>Sim. Atendemos produtoras, agências e marcas diretamente, com uma curadoria ajustada a cada projeto.</p>"
+          },
+          {
+            "q": "O atendimento é personalizado?",
+            "r": "<p>Sim. Cada projeto é conduzido individualmente pela nossa equipe, que interpreta o briefing e direciona a pesquisa considerando estética, orçamento, logística e viabilidade.</p>"
+          },
+          {
+            "q": "Vocês atendem projetos de última hora?",
+            "r": "<p>Sim. A agilidade da equipe e a relação próxima com os proprietários permitem atender pedidos urgentes, de acordo com a disponibilidade dos imóveis.</p>"
+          },
+          {
+            "q": "Vocês trabalham com imóveis em condomínio?",
+            "r": "<p>Sim. Temos um amplo acervo em condomínios, e a nossa equipe verifica antes as regras e restrições de cada um.</p>"
+          },
+          {
+            "q": "Vocês trabalham com exclusividade de segmento ou marca?",
+            "r": "<p>Não.</p>"
+          },
+          {
+            "q": "Posso conhecer o acervo sem ter um projeto em andamento?",
+            "r": "<p>Claro. Conhecer o acervo também inspira projetos futuros, e a nossa equipe está à disposição para apresentar estilos e possibilidades.</p>"
+          }
+        ]
+      },
+      {
+        "id": "projeto-valores-e-pagamento",
         "titulo": "Valores e pagamento",
         "perguntas": [
           {
-            "q": "Qual o valor inicial de uma diária de locação?",
-            "r": "<p>Nosso acervo contempla imóveis com diárias a partir de R$ 6.000, com diferentes possibilidades de acordo com o perfil e as necessidades do projeto.</p>"
+            "q": "Quanto custa uma diária?",
+            "r": "<p>Os valores variam conforme o imóvel, o tamanho da equipe e o tempo de uso. Envie o briefing para receber as opções com os valores.</p>"
           },
           {
-            "q": "O que está incluso no valor da locação?",
-            "r": "<p>O valor contempla a utilização dos ambientes previamente acordados, incluindo mobiliário e decoração existentes no imóvel, pelo período contratado. Necessidades adicionais poderão ser negociadas previamente.</p>"
+            "q": "Quantas horas tem uma diária?",
+            "r": "<p>A diária padrão tem 12 horas, incluindo montagem, filmagem e desmontagem.</p>"
           },
           {
-            "q": "Quantas horas contempla uma diária?",
-            "r": "<p>Nossa diária padrão contempla 12 horas, incluindo o período de montagem, filmagem e desmontagem.</p>"
+            "q": "O que está incluído no valor da locação?",
+            "r": "<p>O uso dos ambientes combinados, com o mobiliário e a decoração do imóvel, pelo período contratado. Necessidades adicionais são negociadas antes.</p>"
           },
           {
-            "q": "Como é calculado o valor da hora extra?",
-            "r": "<p>Cada hora adicional corresponde a 10% do valor total do contrato.</p>"
+            "q": "Como é calculada a hora extra?",
+            "r": "<p>O valor da hora extra é definido no contrato de cada locação.</p>"
           },
           {
-            "q": "Podemos negociar valores para projetos com várias diárias?",
-            "r": "<p>Oferecemos a possibilidade de negociar condições comerciais diferenciadas para projetos que envolvam múltiplas diárias.</p>"
+            "q": "É possível negociar valores para projetos com várias diárias?",
+            "r": "<p>Sim. Para projetos com mais de uma diária, negociamos condições diferenciadas.</p>"
           },
           {
             "q": "Como funciona a cobrança das diárias de montagem e desmontagem?",
-            "r": "<p>Podemos estruturar um pacote personalizado, contemplando as diárias de montagem, filmagem e desmontagem.</p>"
+            "r": "<p>Montamos um pacote sob medida, com as diárias de montagem, filmagem e desmontagem.</p>"
+          },
+          {
+            "q": "É possível aumentar o número de diárias depois da contratação?",
+            "r": "<p>Sim, de acordo com a disponibilidade do imóvel e com a negociação dos novos valores com o proprietário.</p>"
           },
           {
             "q": "Quais são as condições de pagamento?",
-            "r": "<p>O pagamento é sempre antecipado, até dois dias antes da entrada no imóvel. O proprietário deverá receber o valor líquido negociado, com o Imposto de Renda discriminado em contrato.</p>"
+            "r": "<p>O pagamento é sempre antecipado, até um dia antes da entrada no imóvel. O proprietário recebe o valor líquido negociado, com o Imposto de Renda discriminado em contrato.</p>"
           },
           {
-            "q": "É possível realizar o pagamento via pessoa jurídica, com nota fiscal?",
-            "r": "<p>Disponibilizamos essa possibilidade mediante o acréscimo dos impostos incidentes sobre o recebimento do valor na conta pessoa jurídica do proprietário.</p>"
+            "q": "É possível pagar via pessoa jurídica, com nota fiscal?",
+            "r": "<p>Sim, com o acréscimo dos impostos que incidem sobre o recebimento na conta de pessoa jurídica do proprietário.</p>"
           },
           {
             "q": "É necessário depósito caução?",
-            "r": "<p>Não exigimos depósito caução para a contratação de nossas locações.</p>"
+            "r": "<p>Não.</p>"
           },
           {
-            "q": "Qual o prazo para pagamento de horas extras e avarias?",
-            "r": "<p>O prazo estabelecido em contrato é de sete dias corridos após a finalização da locação.</p>"
+            "q": "Como funciona o cancelamento ou a remarcação?",
+            "r": "<p>Cada caso é conduzido individualmente, buscando o melhor acordo entre a produção e o proprietário, dentro das condições do contrato e das multas previstas.</p>"
+          }
+        ]
+      },
+      {
+        "id": "projeto-uso-do-imovel",
+        "titulo": "Uso do imóvel",
+        "perguntas": [
+          {
+            "q": "Podemos usar todos os ambientes do imóvel como base de produção?",
+            "r": "<p>O uso de ambientes para camarim, maquiagem, figurino, catering e equipamentos é combinado antes com o proprietário. Normalmente, um quarto fica fechado para a família.</p>"
+          },
+          {
+            "q": "Podemos usar os utensílios e objetos pessoais do imóvel?",
+            "r": "<p>O imóvel é disponibilizado como cenário. Usar utensílios, abrir armários e gavetas ou mexer em objetos pessoais depende de autorização prévia do proprietário.</p>"
+          },
+          {
+            "q": "Quais cuidados a produção precisa ter com o imóvel?",
+            "r": "<p>Proteger pisos, paredes, móveis e superfícies, manusear com cuidado móveis e objetos de decoração, devolver tudo ao lugar e entregar o imóvel limpo e organizado, nas mesmas condições em que recebeu.</p>"
+          },
+          {
+            "q": "É preciso levar gerador ou dá para usar a energia do imóvel?",
+            "r": "<p>O consumo de água, luz e gás já está incluído no valor da locação. Recomendamos levar gerador. Se a produção preferir usar a energia do imóvel, ou precisar de algo fora do comum, como esvaziar a piscina, um valor adicional é combinado antes com o proprietário e entra no contrato.</p>"
+          },
+          {
+            "q": "É possível filmar à noite, nos fins de semana e em feriados?",
+            "r": "<p>Sim. Avaliamos cada caso de acordo com o perfil do imóvel, as restrições locais e a disponibilidade do proprietário.</p>"
+          },
+          {
+            "q": "Existe um limite de pessoas por locação?",
+            "r": "<p>Não há um limite padrão. A quantidade de profissionais é combinada com cada proprietário, conforme o imóvel e o projeto.</p>"
+          },
+          {
+            "q": "Os moradores ou animais de estimação ficam no imóvel?",
+            "r": "<p>Às vezes, sim. Normalmente um quarto fica reservado para a família, e os animais ficam em um ambiente separado, sem interferir na filmagem. Isso é informado antes.</p>"
+          }
+        ]
+      },
+      {
+        "id": "projeto-assistente-e-produtor-de-locacao",
+        "titulo": "Assistente e produtor de locação",
+        "perguntas": [
+          {
+            "q": "O assistente de locação é obrigatório?",
+            "r": "<p>Sim. Ele garante o alinhamento entre a produção e o proprietário, da aprovação do imóvel até a entrega.</p>"
+          },
+          {
+            "q": "O que faz o assistente de locação?",
+            "r": "<p>Faz a ponte entre a produção e o proprietário, acompanha a visita técnica, faz as vistorias de entrada e saída com um responsável da produtora e acompanha eventuais horas extras e avarias.</p>"
+          },
+          {
+            "q": "Quanto custa o assistente de locação?",
+            "r": "<p>O valor do assistente é informado junto com a proposta do imóvel e inclui uma diária de 12 horas e uma visita técnica.</p>"
+          },
+          {
+            "q": "Quem cuida das autorizações da Spcine e da reserva de vagas para os caminhões?",
+            "r": "<p>A produção. Se precisar de ajuda, temos na nossa equipe um responsável só por autorizações.</p>"
+          },
+          {
+            "q": "Vocês substituem o produtor de locação da produção?",
+            "r": "<p>Não, somos parceiros. Os produtores de locação podem consultar o nosso acervo sem custo para completar a pesquisa, e a Luciana Mantel cuida da negociação com os imóveis que representa.</p>"
+          },
+          {
+            "q": "Quem paga multas ou taxas públicas ligadas à filmagem?",
+            "r": "<p>A produção. Todas as multas ligadas à filmagem são de responsabilidade de quem aluga o imóvel.</p>"
           }
         ]
       },
       {
         "id": "projeto-contrato",
-        "titulo": "Contrato e cancelamento",
+        "titulo": "Contrato",
         "perguntas": [
           {
-            "q": "Com quem é firmado o contrato de locação?",
-            "r": "<p>O contrato é firmado diretamente entre a produtora e o proprietário do imóvel, com a intermediação da Luciana Mantel, que conduz os alinhamentos comerciais e operacionais acordados entre as partes.</p>"
+            "q": "Podemos negociar diretamente com o proprietário?",
+            "r": "<p>Não. Todas as negociações são conduzidas pela Luciana Mantel, que centraliza a comunicação entre a produção e o proprietário e dá clareza e segurança aos dois lados.</p>"
           },
           {
-            "q": "A Mantel possui um contrato padrão de locação?",
-            "r": "<p>Sim. Nosso contrato foi desenvolvido especificamente para o mercado audiovisual, contemplando as particularidades de cada projeto e garantindo segurança jurídica tanto à produtora quanto ao proprietário.</p>"
+            "q": "Com quem é assinado o contrato?",
+            "r": "<p>Entre a produtora e o proprietário, com a intermediação da Luciana Mantel, que conduz os alinhamentos comerciais e operacionais.</p>"
           },
           {
-            "q": "Podemos utilizar o contrato padrão da produtora?",
-            "r": "<p>Sim, desde que seja previamente analisado pela nossa equipe e contemple todas as condições negociadas e as particularidades do imóvel, com a aprovação do proprietário.</p>"
+            "q": "Quando o contrato é assinado?",
+            "r": "<p>Depois da aprovação do imóvel e da visita técnica, antes do pagamento e da entrada no imóvel.</p>"
           },
           {
-            "q": "A Mantel trabalha com exclusividade de segmento ou marca?",
-            "r": "<p>Não trabalhamos com exclusividade de segmento ou marca.</p>"
+            "q": "Vocês têm um contrato padrão?",
+            "r": "<p>Sim. O nosso contrato foi feito para o mercado audiovisual, considera as particularidades de cada projeto e dá segurança jurídica à produtora e ao proprietário.</p>"
           },
           {
-            "q": "Como funciona o cancelamento ou a remarcação de uma locação?",
-            "r": "<p>Cada situação é conduzida individualmente, buscando o melhor alinhamento entre a produção e o proprietário, respeitando as condições contratuais e eventuais multas por cancelamento.</p>"
+            "q": "Podemos usar o contrato padrão da produtora?",
+            "r": "<p>Sim, desde que a nossa equipe analise antes, que ele inclua todas as condições negociadas e as particularidades do imóvel e que o proprietário aprove.</p>"
           },
           {
-            "q": "É possível ampliar o número de diárias após a contratação?",
-            "r": "<p>Sim, mediante disponibilidade do imóvel e negociação dos novos valores com o proprietário.</p>"
+            "q": "Qual é o prazo para pagar horas extras e avarias?",
+            "r": "<p>Até 7 dias corridos após o fim da locação, conforme o contrato.</p>"
           }
         ]
       },
       {
-        "id": "projeto-filmagem",
-        "titulo": "Dia da filmagem",
+        "id": "projeto-durante-e-depois-da-filmagem",
+        "titulo": "Durante e depois da filmagem",
         "perguntas": [
           {
-            "q": "A Mantel oferece suporte durante toda a filmagem?",
-            "r": "<p>Além do assistente presente na locação, nosso departamento de atendimento permanece disponível durante toda a operação, dando suporte à produção e auxiliando na resolução de eventuais imprevistos.</p>"
+            "q": "Vocês dão suporte durante a filmagem?",
+            "r": "<p>Sim. Além do assistente no imóvel, a nossa equipe de atendimento fica disponível durante toda a operação para ajudar a resolver imprevistos.</p>"
           },
           {
-            "q": "O acompanhamento da Mantel termina após a filmagem?",
-            "r": "<p>Nosso trabalho se estende ao pós-job, acompanhando a resolução de eventuais pendências e avaliando a satisfação da produção e do proprietário.</p>"
-          },
-          {
-            "q": "A contratação do assistente de locação é obrigatória?",
-            "r": "<p>A presença do assistente de locação é indispensável para garantir o alinhamento entre a produção e o proprietário, acompanhando o projeto desde a aprovação do imóvel até sua entrega final.</p>"
-          },
-          {
-            "q": "Qual a função do assistente de locação?",
-            "r": "<p>Intermediar a relação entre a produção e o proprietário, acompanhar a visita técnica, realizar as vistorias de entrada e saída junto a um responsável da produtora e acompanhar eventuais horas extras e avarias.</p>"
-          },
-          {
-            "q": "Qual o valor do assistente de locação?",
-            "r": "<p>O investimento é de R$ 1.000, contemplando uma diária de 12 horas e uma visita técnica.</p>"
-          },
-          {
-            "q": "É possível realizar filmagens à noite, aos finais de semana e feriados?",
-            "r": "<p>Sim. Essas possibilidades são avaliadas de acordo com o perfil do imóvel, as restrições locais e a disponibilidade do proprietário.</p>"
-          },
-          {
-            "q": "Existe um limite de profissionais por locação?",
-            "r": "<p>Não trabalhamos com um limite padrão. A quantidade de profissionais é alinhada individualmente com cada proprietário, considerando as características do imóvel e do projeto.</p>"
-          },
-          {
-            "q": "Podemos utilizar todos os ambientes da casa como base de produção?",
-            "r": "<p>A utilização dos ambientes para camarim, maquiagem, figurino, catering e equipamentos deverá ser alinhada previamente com o proprietário. Normalmente, um quarto permanece fechado para uso exclusivo da família.</p>"
-          },
-          {
-            "q": "Podemos utilizar os utensílios e objetos pessoais da casa?",
-            "r": "<p>O imóvel é disponibilizado exclusivamente como cenário. A utilização de utensílios domésticos, a abertura de armários e gavetas e o manuseio de objetos pessoais dependem de autorização prévia do proprietário.</p>"
-          },
-          {
-            "q": "É necessário levar gerador ou podemos utilizar a energia elétrica da casa?",
-            "r": "<p>Recomendamos que a produção leve um gerador. Caso opte pela utilização da energia elétrica do imóvel, será negociado um valor adicional de comum acordo entre a produção e o proprietário.</p>"
+            "q": "O acompanhamento termina com a filmagem?",
+            "r": "<p>Não. Seguimos acompanhando a resolução de pendências e ouvimos a produção e o proprietário sobre a experiência.</p>"
           }
         ]
       },
       {
-        "id": "projeto-condominios",
-        "titulo": "Condomínios, autorizações e eventos",
+        "id": "projeto-eventos",
+        "titulo": "Eventos",
         "perguntas": [
           {
-            "q": "A Mantel trabalha com imóveis em condomínios?",
-            "r": "<p>Sim. Contamos com um amplo acervo de imóveis em condomínios, cujas normas e eventuais restrições são verificadas previamente pela nossa equipe, de acordo com as necessidades do projeto.</p>"
+            "q": "Vocês têm imóveis para eventos?",
+            "r": "<p>Sim. Temos uma seleção de imóveis exclusivos, com arquitetura e personalidade, para eventos corporativos, sociais e lançamentos de marcas.</p>"
           },
           {
-            "q": "Quem é responsável pelas autorizações da Spcine e pela reserva de vagas para os caminhões?",
-            "r": "<p>Contamos com um produtor de locação em nossa equipe, especializado na obtenção dessas autorizações. Esse serviço é opcional, contratado à parte, com valores definidos de acordo com as necessidades do projeto.</p>"
+            "q": "Vocês produzem o evento também?",
+            "r": "<p>Não. A nossa especialidade é o imóvel: seleção, negociação, contratação e acompanhamento da locação. A produção do evento fica com a empresa contratante.</p>"
           },
           {
-            "q": "A Mantel disponibiliza imóveis para eventos sociais e corporativos?",
-            "r": "<p>Contamos com uma seleção dos mais exclusivos imóveis, onde arquitetura, sofisticação e personalidade se encontram para proporcionar experiências memoráveis em eventos sociais, corporativos e lançamentos de grandes marcas.</p>"
-          },
-          {
-            "q": "A Mantel disponibiliza imóveis para eventos ou também realiza a produção do evento?",
-            "r": "<p>Nossa especialidade é a curadoria de imóveis para eventos, conduzindo a seleção, a negociação, a contratação e o acompanhamento da locação. A produção do evento fica a cargo da empresa contratante.</p>"
+            "q": "Que tipos de projeto vocês atendem?",
+            "r": "<p>Campanhas publicitárias, filmes, séries, novelas, editoriais, clipes, lançamentos de marca e eventos corporativos e sociais, entre muitas outras possibilidades. Traga o seu projeto, por mais inovador que seja. A locação fica por nossa conta.</p>"
           }
         ]
       }
