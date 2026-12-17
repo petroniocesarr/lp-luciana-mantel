@@ -138,6 +138,22 @@ const b = import.meta.env.BASE_URL;
           </span>
         </button>
       </li>
+      <li>
+        <button
+          type="button"
+          class="press__card"
+          data-print-open="lofficiel"
+          aria-label="Ampliar matéria da L’Officiel: Luciana Mantel na revista L’Officiel: Olho de Lince"
+        >
+          <span class="press__logo">
+            <img src={`${b}media/imprensa/lofficiel.svg`} alt="" style="height:1.5rem" loading="lazy" />
+          </span>
+          <span class="press__t">Luciana Mantel na revista L’Officiel: Olho de Lince.</span>
+          <span class="press__more">
+            Ampliar <i aria-hidden="true"></i>
+          </span>
+        </button>
+      </li>
     </ul>
     <button type="button" class="link press__toggle" data-press-more aria-expanded="false" aria-controls="press-more">
       Ver outras matérias
@@ -257,6 +273,35 @@ const b = import.meta.env.BASE_URL;
         </p>
         <figure class="print__foto">
           <img src={`${b}media/imprensa/fotos/casa-e-jardim-2021.webp`} alt="" loading="lazy" />
+        </figure>
+      </article>
+    </dialog>
+    <dialog class="print" data-print="lofficiel" aria-label="Matéria da L’Officiel" data-lenis-prevent>
+      <button type="button" class="print__close" data-print-close aria-label="Fechar">
+        ×
+      </button>
+      <article class="print__paper">
+        <img class="print__logo" src={`${b}media/imprensa/lofficiel.svg`} alt="L’Officiel" />
+        <h3 class="print__t">Luciana Mantel na revista L’Officiel: Olho de Lince.</h3>
+        <p class="print__sub">
+          A revista destaca o acervo de imóveis da boutique para publicidade, filmagens e eventos corporativos
+        </p>
+        <figure class="print__foto">
+          <picture>
+            <source
+              media="(width <= 40rem)"
+              srcset={`${b}media/imprensa/fotos/lofficiel-olho-de-lince-mobile.webp`}
+              width="392"
+              height="674"
+            />
+            <img
+              src={`${b}media/imprensa/fotos/lofficiel-olho-de-lince.webp`}
+              alt="Recorte da nota “Olho de Lince”, da L’Officiel, com a foto de Luciana Mantel"
+              width="664"
+              height="329"
+              loading="lazy"
+            />
+          </picture>
         </figure>
       </article>
     </dialog>
