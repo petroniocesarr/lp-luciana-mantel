@@ -1711,7 +1711,7 @@ html.menu-open .burger i:nth-child(2) {
   padding: calc(var(--header-h) + 6rem) var(--pad) 6rem;
   background:
     radial-gradient(ellipse 80% 90% at 12% 80%, #0a0a0ab8 0%, #0a0a0a80 45%, #0a0a0a2e 100%),
-    url(/media/img/lm26.webp) 50% / cover;
+    url(/media/img/im23.webp) 50% / cover;
   align-items: end;
   display: flex;
 }
@@ -3504,4 +3504,11 @@ html[data-perfil='tem'] [data-caminho='tem'] {
   .gate__marca .logo-linha {
     width: 10rem;
   }
+}
+
+/* ---------- Dúvidas: só as perguntas do caminho escolhido na entrada ---------- */
+html[data-perfil] .faq__perfis,
+html[data-perfil] .sem-perfil,
+html:not([data-perfil]) .com-perfil {
+  display: none;
 }

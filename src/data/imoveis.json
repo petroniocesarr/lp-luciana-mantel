@@ -6,14 +6,24 @@
     "texto": "Coberturas, lofts e apartamentos clássicos, com pé-direito alto, luz natural e vista.",
     "imoveis": [
       {
-        "codigo": "LM 27",
-        "foto": "lm27.webp",
-        "nome": "Apartamento duplex com mezanino e vista para a cidade"
+        "codigo": "LM 07",
+        "foto": "im07.webp",
+        "nome": "Apartamento com sala integrada à varanda e vista para a cidade"
       },
       {
-        "codigo": "LM 33",
-        "foto": "lm33.webp",
-        "nome": "Apartamento clássico com lareira e piso de taco"
+        "codigo": "LM 08",
+        "foto": "im08.webp",
+        "nome": "Apartamento amplo com forro de madeira e vista panorâmica"
+      },
+      {
+        "codigo": "LM 17",
+        "foto": "im17.webp",
+        "nome": "Duplex de pé-direito duplo com escada e terraço"
+      },
+      {
+        "codigo": "LM 02",
+        "foto": "im02.webp",
+        "nome": "Apartamento clássico de pé-direito duplo com piano e sacada"
       }
     ]
   },
@@ -24,24 +34,34 @@
     "texto": "Imóveis modernos e clássicos em bairros residenciais, com jardim, piscina e espaço para a equipe.",
     "imoveis": [
       {
-        "codigo": "LM 18",
-        "foto": "lm18.webp",
-        "nome": "Imóvel modernista com jardim em pedra portuguesa"
+        "codigo": "LM 03",
+        "foto": "im03.webp",
+        "nome": "Imóvel contemporâneo com piscina de borda infinita e vista para a cidade"
       },
       {
-        "codigo": "LM 14",
-        "foto": "lm14.webp",
-        "nome": "Imóvel de volumes brancos com pátio de pedras"
+        "codigo": "LM 05",
+        "foto": "im05.webp",
+        "nome": "Imóvel com deck de madeira, raia e vista para a cidade"
       },
       {
-        "codigo": "LM 12",
-        "foto": "lm12.webp",
-        "nome": "Imóvel com pátio verde e piso de taco"
+        "codigo": "LM 11",
+        "foto": "im11.webp",
+        "nome": "Imóvel modernista em concreto e madeira"
       },
       {
-        "codigo": "LM 16",
-        "foto": "lm16.webp",
-        "nome": "Imóvel suspenso entre árvores com piscina orgânica"
+        "codigo": "LM 01",
+        "foto": "im01.webp",
+        "nome": "Imóvel com jardim interno e escada em espiral"
+      },
+      {
+        "codigo": "LM 10",
+        "foto": "im10.webp",
+        "nome": "Imóvel contemporâneo com fachada de vidro e piscina"
+      },
+      {
+        "codigo": "LM 21",
+        "foto": "im21.webp",
+        "nome": "Mansão neoclássica com palmeiras imperiais"
       }
     ]
   },
@@ -70,24 +90,24 @@
     "texto": "Imóveis cercados de natureza, com varanda e lareira, para cenas de família, campanhas e editoriais.",
     "imoveis": [
       {
-        "codigo": "LM 26",
-        "foto": "lm26.webp",
-        "nome": "Imóvel térreo de madeira entre colinas"
+        "codigo": "LM 14",
+        "foto": "im14.webp",
+        "nome": "Imóvel de campo com sala de pedra aberta para o lago"
       },
       {
-        "codigo": "LM 09",
-        "foto": "lm09.webp",
-        "nome": "Imóvel envidraçado com piscina de borda infinita"
+        "codigo": "LM 19",
+        "foto": "im19.webp",
+        "nome": "Imóvel de campo com piscina e lounge com lareira externa"
       },
       {
-        "codigo": "LM 15",
-        "foto": "lm15.webp",
-        "nome": "Imóvel com varanda ampla e vista para a água"
+        "codigo": "LM 12",
+        "foto": "im12.webp",
+        "nome": "Imóvel de campo em pedra e concreto, com raia e vista para as colinas"
       },
       {
-        "codigo": "LM 06",
-        "foto": "lm06.webp",
-        "nome": "Imóvel de madeira na mata com gramado e piscina"
+        "codigo": "LM 22",
+        "foto": "im22.webp",
+        "nome": "Imóvel com biblioteca, janelas em arco e vista para o campo"
       }
     ]
   },
@@ -98,19 +118,24 @@
     "texto": "Sedes de fazenda e sítios com grandes áreas abertas, para filmes, novelas, campanhas e eventos.",
     "imoveis": [
       {
-        "codigo": "LM 02",
-        "foto": "lm02.webp",
-        "nome": "Fazenda com ciprestes e piscina"
+        "codigo": "LM 13",
+        "foto": "im13.webp",
+        "nome": "Sede de fazenda com haras, fonte e palmeiras"
       },
       {
-        "codigo": "LM 32",
-        "foto": "lm32.webp",
-        "nome": "Sede cercada de mata com gramado amplo"
+        "codigo": "LM 09",
+        "foto": "im09.webp",
+        "nome": "Casarão de fazenda com alameda de palmeiras imperiais"
       },
       {
-        "codigo": "LM 04",
-        "foto": "lm04.webp",
-        "nome": "Casarão colonial com palmeiras e piscina"
+        "codigo": "LM 20",
+        "foto": "im20.webp",
+        "nome": "Palacete com salão de mármore e escadaria dupla"
+      },
+      {
+        "codigo": "LM 23",
+        "foto": "im23.webp",
+        "nome": "Sede com biblioteca em madeira e lustre de cristal"
       }
     ]
   }

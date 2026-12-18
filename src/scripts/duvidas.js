@@ -1,6 +1,7 @@
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
-// Central de dúvidas: perfil > categoria > pergunta, com busca em tudo.
+// Central de dúvidas: categoria > pergunta, só do caminho escolhido na entrada do site
+// (quem tem imóvel ou quem precisa de um). Sem escolha feita, os dois caminhos aparecem.
 // Link direto: /duvidas/#tenho-um-imovel (perfil) ou /duvidas/#projeto-valores (categoria).
 const semAcento = (t) =>
   t
@@ -28,13 +29,17 @@ function ligarFaq() {
   const aberta = {};
   for (const p of paineis) aberta[p.dataset.faqPainel] = p.querySelector('[data-faq-cat]').dataset.faqCat;
   let perfil = 'projeto';
+  // Com o caminho já escolhido no site, a página mostra só as perguntas dele
+  const fixo = Boolean(document.documentElement.dataset.perfil);
+  const doPerfil = (el) => el.closest('[data-faq-painel]').dataset.faqPainel === perfil;
+  const totalVisivel = () => (fixo ? itens.filter(doPerfil).length : Number(contagem.dataset.faqTotal));
 
   const atualizarAltura = () => requestAnimationFrame(() => ScrollTrigger.refresh());
 
   function mostrar() {
     raiz.classList.remove('is-buscando');
     vazio.hidden = true;
-    contagem.textContent = `${contagem.dataset.faqTotal} perguntas`;
+    contagem.textContent = `${totalVisivel()} perguntas`;
     for (const b of perfis) b.setAttribute('aria-pressed', String(b.dataset.faqPerfil === perfil));
     for (const p of paineis) p.hidden = p.dataset.faqPainel !== perfil;
     const ativas = Object.values(aberta);
@@ -58,7 +63,7 @@ function ligarFaq() {
     let n = 0;
     raiz.classList.add('is-buscando');
     for (const i of itens) {
-      i.hidden = !termos.every((t) => i.dataset.busca.includes(t));
+      i.hidden = (fixo && !doPerfil(i)) || !termos.every((t) => i.dataset.busca.includes(t));
       if (!i.hidden) n++;
     }
     for (const i of itens) i.open = !i.hidden && n <= 6;
