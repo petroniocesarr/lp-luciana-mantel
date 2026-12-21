@@ -49,8 +49,6 @@ const b = import.meta.env.BASE_URL;
 <!-- TESTE DE COR DOS DESTAQUES (só na Home): dourado em algumas seções, vermelho em outras.
      Depois que a Luciana escolher, apagar este bloco e aplicar a cor escolhida no global.css. -->
 <style is:global>
-  .hero em,
-  .hero em *,
   .manifesto em,
   .manifesto em *,
   .acervo em,
@@ -67,7 +65,6 @@ const b = import.meta.env.BASE_URL;
     color: #c58a42;
     text-shadow: none;
   }
-  .hero em,
   .cta em {
     filter: drop-shadow(0 1px 10px rgb(0 0 0 / 0.45));
   }
@@ -83,7 +80,7 @@ const b = import.meta.env.BASE_URL;
   // Teste do dourado: as animações quebram o destaque em palavras e letras, e cada pedaço
   // ganharia o seu próprio degradê. Aqui cada pedaço mostra só a sua fatia de um degradê único,
   // do tamanho do destaque inteiro.
-  const OURO = '.hero em, .manifesto em, .acervo em, .about em, .cta em';
+  const OURO = '.manifesto em, .acervo em, .about em, .cta em';
   function alinhar(em: HTMLElement) {
     const caixa = em.getBoundingClientRect();
     if (!caixa.width) return;
