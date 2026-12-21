@@ -1,30 +1,44 @@
 ---
 import logo from '../../assets/logo-uma-linha.svg?raw';
 const b = import.meta.env.BASE_URL;
+const caminhos = [
+  {
+    perfil: 'tem',
+    foto: 'im05.webp',
+    titulo: 'Tenho um imóvel',
+    texto: 'Quero apresentá-lo para produções/eventos.',
+  },
+  {
+    perfil: 'quer',
+    foto: 'im03.webp',
+    titulo: 'Preciso de um imóvel',
+    texto: 'Quero encontrar um para produções/eventos.',
+  },
+];
 ---
 
-<div class="gate" data-gate role="dialog" aria-modal="true" aria-labelledby="gate-t">
-  <header class="gate__topo">
+<div class="gate escolha" data-gate role="dialog" aria-modal="true" aria-labelledby="gate-t">
+  <header class="escolha__topo">
     <h2 class="gate__pergunta" id="gate-t">O que te traz aqui?</h2>
     <p class="gate__marca">
       <span class="gate__boutique">Boutique de Casas</span>
       <span class="logo-linha"><span class="sr-only">Luciana Mantel</span><Fragment set:html={logo} /></span>
     </p>
   </header>
-  <button type="button" class="gate__side" data-perfil="tem">
-    <img src={`${b}media/img/im05.webp`} alt="" width="1344" height="756" />
-    <span class="gate__title">Tenho um imóvel</span>
-    <span class="gate__desc">Quero apresentá-lo para produções e eventos.</span>
-    <span class="btn btn--glass">
-      Entrar <i class="btn__arrow"></i>
-    </span>
-  </button>
-  <button type="button" class="gate__side" data-perfil="quer">
-    <img src={`${b}media/img/im03.webp`} alt="" width="1344" height="756" />
-    <span class="gate__title">Preciso de um imóvel</span>
-    <span class="gate__desc">Procuro uma locação para a minha produção ou evento.</span>
-    <span class="btn btn--glass">
-      Entrar <i class="btn__arrow"></i>
-    </span>
-  </button>
+  <div class="escolha__cards">
+    {caminhos.map((c) => (
+      <button type="button" class="escolha__card" data-perfil={c.perfil}>
+        <span class="escolha__foto">
+          <img src={`${b}media/img/${c.foto}`} alt="" width="1344" height="756" />
+        </span>
+        <span class="escolha__texto">
+          <span class="escolha__titulo">{c.titulo}</span>
+          <span class="escolha__desc">{c.texto}</span>
+          <span class="btn btn--glass">
+            Entrar <i class="btn__arrow" />
+          </span>
+        </span>
+      </button>
+    ))}
+  </div>
 </div>
