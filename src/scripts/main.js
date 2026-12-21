@@ -628,7 +628,7 @@ function openGate() {
   let t = $$(`[data-perfil]`, e);
   return (
     gsap.fromTo(t, { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 1.1, ease: EASE, stagger: 0.12 }),
-    setTimeout(() => t[0]?.focus({ preventScroll: !0 }), 300),
+    setTimeout(() => e.focus({ preventScroll: !0 }), 300),
     new Promise((n) => {
       let r = (r) => {
         let i = r.currentTarget.dataset.perfil;

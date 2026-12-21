@@ -63,6 +63,7 @@ const b = import.meta.env.BASE_URL;
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
+    background-repeat: no-repeat;
     color: #dcbd7c;
     text-shadow: none;
   }
@@ -77,3 +78,34 @@ const b = import.meta.env.BASE_URL;
     color: #d8342c;
   }
 </style>
+
+<script>
+  // Teste do dourado: as animações quebram o destaque em palavras e letras, e cada pedaço
+  // ganharia o seu próprio degradê. Aqui cada pedaço mostra só a sua fatia de um degradê único,
+  // do tamanho do destaque inteiro.
+  const OURO = '.hero em, .manifesto em, .acervo em, .about em, .cta em';
+  function alinhar(em: HTMLElement) {
+    const caixa = em.getBoundingClientRect();
+    if (!caixa.width) return;
+    const pedacos = [em, ...em.querySelectorAll<HTMLElement>('*')];
+    for (const p of pedacos) {
+      const r = p.getBoundingClientRect();
+      p.style.backgroundSize = `${caixa.width}px 100%`;
+      p.style.backgroundPosition = `${caixa.left - r.left}px 0`;
+    }
+  }
+  let observador: ResizeObserver | undefined;
+  function ligar() {
+    observador?.disconnect();
+    const destaques = [...document.querySelectorAll<HTMLElement>(OURO)];
+    if (!destaques.length) return;
+    observador = new ResizeObserver((entradas) => entradas.forEach((e) => alinhar(e.target as HTMLElement)));
+    for (const em of destaques) observador.observe(em);
+    const todos = () => destaques.forEach(alinhar);
+    // Depois que os títulos são quebrados em palavras e que as fontes carregam
+    requestAnimationFrame(todos);
+    setTimeout(todos, 600);
+    document.fonts.ready.then(todos);
+  }
+  document.addEventListener('astro:page-load', ligar);
+</script>

@@ -17,13 +17,13 @@ const caminhos = [
 ];
 ---
 
-<div class="gate escolha" data-gate role="dialog" aria-modal="true" aria-labelledby="gate-t">
+<div class="gate escolha" data-gate role="dialog" aria-modal="true" aria-labelledby="gate-t" tabindex="-1">
   <header class="escolha__topo">
-    <h2 class="gate__pergunta" id="gate-t">O que te traz aqui?</h2>
-    <p class="gate__marca">
-      <span class="gate__boutique">Boutique de Casas</span>
+    <p class="escolha__marca">
+      <span class="escolha__boutique">Boutique de Casas</span>
       <span class="logo-linha"><span class="sr-only">Luciana Mantel</span><Fragment set:html={logo} /></span>
     </p>
+    <h2 class="escolha__pergunta" id="gate-t">O que te traz aqui?</h2>
   </header>
   <div class="escolha__cards">
     {caminhos.map((c) => (
