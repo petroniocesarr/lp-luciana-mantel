@@ -2,7 +2,6 @@
 import { ClientRouter } from 'astro:transitions';
 import '../styles/global.css';
 import Preloader from '../components/estrutura/Preloader.astro';
-import Ambient from '../components/estrutura/Ambient.astro';
 import Grain from '../components/estrutura/Grain.astro';
 import Progress from '../components/estrutura/Progress.astro';
 import Header from '../components/estrutura/Header.astro';
@@ -59,7 +58,6 @@ const url = dominio + path;
   </head>
   <body>
     <Preloader />
-    <Ambient />
     <Grain />
     <Progress />
     <Header />
